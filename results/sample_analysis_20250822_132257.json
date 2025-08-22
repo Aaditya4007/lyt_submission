@@ -1,0 +1,1134 @@
+[
+  {
+    "question_id": "006d7",
+    "subject": "Mathematics",
+    "timestamp": "2025-08-22T13:17:02.181080",
+    "relevance_evaluation": {
+      "question_id": null,
+      "subject": "Mathematics",
+      "overall_score": 10.0,
+      "dimension_scores": {
+        "conceptual_similarity": 10.0,
+        "structural_similarity": 10.0,
+        "difficulty_alignment": 10.0,
+        "solution_transferability": 10.0
+      },
+      "individual_evaluations": [
+        {
+          "conceptual_similarity": {
+            "score": 10,
+            "reasoning": "Both the main question and the similar question test identical underlying mathematical concepts. These include matrix multiplication with complex numbers, identifying cyclical patterns in matrix powers, solving for a variable (n) based on a matrix equality ($A^n = A$), and counting elements within a specified range that satisfy the condition. The core idea of finding the order of the matrix's powers to determine when it returns to 'A' is central to both."
+          },
+          "structural_similarity": {
+            "score": 10,
+            "reasoning": "The problem structures are virtually identical. The matrix A is precisely the same in both questions, the condition '$A^n = A$' is identical, and the set {n ∈ {1,2, ..., 100}} is also identical (the only difference being the language of presentation, Hindi vs. English, and a minor typo 'I = √-1' instead of 'i = √-1' in the similar question's description which doesn't change the meaning). Both ask for the 'number of elements in the set'. This is an exact structural match."
+          },
+          "difficulty_alignment": {
+            "score": 10,
+            "reasoning": "Since the main question and the similar question are essentially the same problem, their difficulty levels are perfectly aligned. The challenge comes from the matrix multiplication with complex numbers, recognizing the pattern (specifically finding that $A^4 = I$), and then correctly applying arithmetic progression concepts to count the valid values of n. Both questions present the exact same computational and logical hurdles."
+          },
+          "solution_transferability": {
+            "score": 10,
+            "reasoning": "The solution method provided for the similar question is directly and completely transferable because the questions are identical. Every step outlined – calculating $A^2$ and $A^4$, identifying $A^4=I$, deducing the pattern for $A^n=A$ (i.e., $n=1, 5, 9, ...$), and counting terms in the arithmetic progression – is exactly what needs to be done to solve the main question. The solution approach is not just applicable; it *is* the solution for the main question."
+          },
+          "overall_assessment": "This 'similar question' is, in fact, the exact same question translated into English. It provides a perfect representation of the main question in terms of concepts, structure, difficulty, and solution method. While excellent for direct practice, it doesn't offer variations that test a deeper understanding of the underlying principles with different parameters.",
+          "improvement_suggestions": "To find better 'similar questions' (i.e., questions that are similar but not identical), one could vary the parameters while retaining the core concepts: \\n1. Change the elements of the matrix A, perhaps using different complex numbers or simpler/more complex real numbers, while ensuring it still exhibits a cyclical pattern in its powers. \\n2. Modify the condition, e.g., find n such that $A^n = I$ (identity matrix), $A^n = -A$, or $A^n = A^2$. \\n3. Change the range for n, e.g., {1, ..., 50} or {1, ..., 200}. \\n4. Use a different size matrix (e.g., 3x3) if appropriate for the target audience's curriculum, while keeping the complex number and power-cycle aspects. \\n5. Introduce matrices that might lead to nilpotent or idempotent properties instead of cyclical ones, to test a broader understanding of matrix powers.",
+          "similar_question_index": 0,
+          "original_similarity_score": 0.981
+        },
+        {
+          "conceptual_similarity": {
+            "score": 10,
+            "reasoning": "The similar question is conceptually identical to the main question. Both require understanding matrix multiplication, powers of matrices, operations with complex numbers, identifying cyclic patterns in matrix powers (specifically A^n = A), and then applying arithmetic progression to count elements within a given range. The matrix A, the condition A^n = A, and the domain for 'n' are all exactly the same."
+          },
+          "structural_similarity": {
+            "score": 10,
+            "reasoning": "The structural composition of the similar question is exactly the same as the main question. Both present a 2x2 matrix A with complex entries, define the range for 'n' as {1, 2, ..., 100}, state the condition A^n = A, and ask for the number of elements satisfying this condition. The only difference is the language (Hindi vs. English) and minor formatting (e.g., delimiters for the matrix)."
+          },
+          "difficulty_alignment": {
+            "score": 10,
+            "reasoning": "Since the similar question is mathematically identical to the main question, their difficulty levels are perfectly aligned. Both require the same sequence of calculations (matrix powers with complex numbers) and the same logical steps (identifying the cycle, applying an arithmetic progression). Any difficulty encountered in one would be exactly mirrored in the other."
+          },
+          "solution_transferability": {
+            "score": 10,
+            "reasoning": "The solution method provided for the similar question is directly and completely transferable to the main question. The steps of calculating A^2 and A^4, identifying A^4 = I, deducing A^5 = A, and then finding the arithmetic progression (1, 5, 9, ..., 97) and counting its terms, are precisely the steps needed to solve the main question because the questions are mathematically identical."
+          },
+          "overall_assessment": "This 'similar question' is, in fact, an exact duplicate of the main question in terms of its mathematical content, differing only in language and minor presentation. It perfectly represents the main question across all evaluated dimensions, making it an excellent resource for practice or comparison if a translation is available or not required. The original similarity score of 0.98 is accurate, as the content is virtually identical.",
+          "improvement_suggestions": "Since the provided similar question is an exact duplicate, there are no improvements needed to make *it* better represent the main question. However, if the goal is to generate *other* truly 'similar' questions (not identical ones) for broader practice, suggestions would include: 1. Vary the specific complex entries of the matrix A while keeping it 2x2 and potentially leading to a cyclic pattern. 2. Change the condition (e.g., A^n = I, A^n = -A, or A^n = A^k for some k). 3. Alter the range for 'n' (e.g., 1 to 50, 1 to 200). 4. Introduce a 3x3 matrix with similar properties (if within the scope of the curriculum). 5. Ask for a different output, such as the sum of all such 'n', or the largest 'n'.",
+          "similar_question_index": 1,
+          "original_similarity_score": 0.98
+        }
+      ],
+      "recommendations": []
+    },
+    "solution_without_context": {
+      "approach": "The problem requires finding the number of integers 'n' in the range {1, 2, ..., 100} such that $A^n = A$. The primary approach is to calculate successive powers of the given matrix A ($A^2, A^3, A^4, ...$) until a pattern emerges. Specifically, we aim to find the first 'k' such that $A^k = A$ or, more commonly, $A^k = I$ (the identity matrix), which then allows us to deduce the pattern for $A^n$. Once the condition on 'n' is established, we will count how many such 'n' exist within the specified range.",
+      "steps": [
+        {
+          "step_number": 1,
+          "description": "Define the given matrix A.",
+          "work": "$A = \\\\begin{pmatrix} 1+i & 1 \\\\ -i & 0 \\\\end{pmatrix}$",
+          "explanation": "This is the starting point provided in the problem statement. We need to work with this matrix."
+        },
+        {
+          "step_number": 2,
+          "description": "Calculate $A^2 = A \\\\cdot A$.",
+          "work": "$A^2 = \\\\begin{pmatrix} 1+i & 1 \\\\ -i & 0 \\\\end{pmatrix} \\\\begin{pmatrix} 1+i & 1 \\\\ -i & 0 \\\\end{pmatrix}$ \\\\\\\\ $A^2 = \\\\begin{pmatrix} (1+i)(1+i) + (1)(-i) & (1+i)(1) + (1)(0) \\\\\\\\ (-i)(1+i) + (0)(-i) & (-i)(1) + (0)(0) \\\\end{pmatrix}$ \\\\\\\\ $A^2 = \\\\begin{pmatrix} (1+2i+i^2) - i & 1+i \\\\\\\\ (-i-i^2) & -i \\\\end{pmatrix}$ \\\\\\\\ Since $i^2 = -1$: \\\\\\\\ $A^2 = \\\\begin{pmatrix} (1+2i-1) - i & 1+i \\\\\\\\ (-i-(-1)) & -i \\\\end{pmatrix}$ \\\\\\\\ $A^2 = \\\\begin{pmatrix} i & 1+i \\\\\\\\ 1-i & -i \\\\end{pmatrix}$",
+          "explanation": "We perform standard matrix multiplication. Careful attention is paid to the complex number arithmetic, especially $i^2 = -1$."
+        },
+        {
+          "step_number": 3,
+          "description": "Calculate $A^3 = A^2 \\\\cdot A$.",
+          "work": "$A^3 = \\\\begin{pmatrix} i & 1+i \\\\\\\\ 1-i & -i \\\\end{pmatrix} \\\\begin{pmatrix} 1+i & 1 \\\\\\\\ -i & 0 \\\\end{pmatrix}$ \\\\\\\\ $A^3 = \\\\begin{pmatrix} i(1+i) + (1+i)(-i) & i(1) + (1+i)(0) \\\\\\\\ (1-i)(1+i) + (-i)(-i) & (1-i)(1) + (-i)(0) \\\\end{pmatrix}$ \\\\\\\\ $A^3 = \\\\begin{pmatrix} (i+i^2) + (-i-i^2) & i \\\\\\\\ (1-i^2) + i^2 & 1-i \\\\end{pmatrix}$ \\\\\\\\ Since $i^2 = -1$: \\\\\\\\ $A^3 = \\\\begin{pmatrix} (i-1) + (-i+1) & i \\\\\\\\ (1-(-1)) + (-1) & 1-i \\\\end{pmatrix}$ \\\\\\\\ $A^3 = \\\\begin{pmatrix} 0 & i \\\\\\\\ 2-1 & 1-i \\\\end{pmatrix}$ \\\\\\\\ $A^3 = \\\\begin{pmatrix} 0 & i \\\\\\\\ 1 & 1-i \\\\end{pmatrix}$",
+          "explanation": "We continue the matrix multiplication, using the result from $A^2$. Again, careful handling of complex numbers is essential."
+        },
+        {
+          "step_number": 4,
+          "description": "Calculate $A^4 = A^3 \\\\cdot A$.",
+          "work": "$A^4 = \\\\begin{pmatrix} 0 & i \\\\\\\\ 1 & 1-i \\\\end{pmatrix} \\\\begin{pmatrix} 1+i & 1 \\\\\\\\ -i & 0 \\\\end{pmatrix}$ \\\\\\\\ $A^4 = \\\\begin{pmatrix} 0(1+i) + i(-i) & 0(1) + i(0) \\\\\\\\ 1(1+i) + (1-i)(-i) & 1(1) + (1-i)(0) \\\\end{pmatrix}$ \\\\\\\\ $A^4 = \\\\begin{pmatrix} -i^2 & 0 \\\\\\\\ (1+i) + (-i+i^2) & 1 \\\\end{pmatrix}$ \\\\\\\\ Since $i^2 = -1$: \\\\\\\\ $A^4 = \\\\begin{pmatrix} -(-1) & 0 \\\\\\\\ (1+i) + (-i-1) & 1 \\\\end{pmatrix}$ \\\\\\\\ $A^4 = \\\\begin{pmatrix} 1 & 0 \\\\\\\\ 0 & 1 \\\\end{pmatrix}$ \\\\\\\\ So, $A^4 = I$, where I is the identity matrix.",
+          "explanation": "This is a crucial discovery. Finding that a power of A equals the identity matrix simplifies finding $A^n$ significantly, as matrix powers become periodic with a period of 4."
+        },
+        {
+          "step_number": 5,
+          "description": "Determine the condition on 'n' for $A^n = A$.",
+          "work": "We need to find 'n' such that $A^n = A$. \\\\\\\\ We know $A^4 = I$. \\\\\\\\ For $n=1$, $A^1 = A$. So $n=1$ is a solution. \\\\\\\\ For $n>1$, we can write 'n' in the form $n = 4k+r$, where $k$ is a non-negative integer and $r$ is the remainder (1, 2, 3, or 4). \\\\\\\\ Then $A^n = A^{4k+r} = (A^4)^k \\\\cdot A^r = I^k \\\\cdot A^r = I \\\\cdot A^r = A^r$. \\\\\\\\ So the condition $A^n = A$ reduces to $A^r = A$. \\\\\\\\ Let's check for $r \\\\in \\\\{1, 2, 3, 4\\\\}$: \\\\\\\\ - If $r=1$: $A^1 = A$. This matches. \\\\\\\\ - If $r=2$: $A^2 = \\\\begin{pmatrix} i & 1+i \\\\\\\\ 1-i & -i \\\\end{pmatrix} \\\\ne A$. \\\\\\\\ - If $r=3$: $A^3 = \\\\begin{pmatrix} 0 & i \\\\\\\\ 1 & 1-i \\\\end{pmatrix} \\\\ne A$. \\\\\\\\ - If $r=4$: $A^4 = I \\\\ne A$. \\\\\\\\ Thus, the only remainder 'r' for which $A^r = A$ is $r=1$. \\\\\\\\ Therefore, 'n' must be of the form $n = 4k+1$ for some integer $k \\\\ge 0$.",
+          "explanation": "Since $A^4=I$, the powers of A repeat every 4 terms ($A^1, A^2, A^3, A^4=I, A^5=A, A^6=A^2, ...$). We use this periodicity to simplify $A^n$ to $A^r$ where 'r' is the remainder of 'n' when divided by 4. By checking $A^1, A^2, A^3, A^4$, we find that only $A^1$ equals A itself."
+        },
+        {
+          "step_number": 6,
+          "description": "Find all values of 'n' in the set {1, 2, ..., 100} that satisfy $n = 4k+1$.",
+          "work": "We need to find the number of integers $n \\\\in \\\\{1, 2, \\\\dots, 100\\\\}$ such that $n = 4k+1$ for $k \\\\ge 0$. \\\\\\\\ For the smallest value: \\\\\\\\ If $k=0$, $n = 4(0)+1 = 1$. This is in the set. \\\\\\\\ For the largest value: \\\\\\\\ We need $4k+1 \\\\le 100$. \\\\\\\\ $4k \\\\le 99$. \\\\\\\\ $k \\\\le \\\\frac{99}{4}$. \\\\\\\\ $k \\\\le 24.75$. \\\\\\\\ Since $k$ must be an integer, the largest possible value for $k$ is $24$. \\\\\\\\ For $k=24$, $n = 4(24)+1 = 96+1 = 97$. This is in the set.",
+          "explanation": "We determine the range of 'k' values that produce 'n' values within the specified interval [1, 100]. This involves solving linear inequalities for 'k'."
+        },
+        {
+          "step_number": 7,
+          "description": "Count the number of valid 'n' values.",
+          "work": "The possible integer values for $k$ are $0, 1, 2, \\\\dots, 24$. \\\\\\\\ The number of values of $k$ is $24 - 0 + 1 = 25$. \\\\\\\\ Each value of $k$ corresponds to a unique value of $n$ that satisfies the condition.",
+          "explanation": "The number of integers in a range $[a, b]$ (inclusive) is $b-a+1$. Applying this to the range of 'k' values gives the total count of 'n'."
+        }
+      ],
+      "final_answer": "25",
+      "key_concepts": [
+        "Matrix Multiplication",
+        "Powers of Matrices",
+        "Identity Matrix",
+        "Complex Numbers (properties of 'i')",
+        "Periodicity of Matrix Powers",
+        "Modular Arithmetic (implicit in $n = 4k+r$)",
+        "Counting Integers in a Range"
+      ],
+      "common_mistakes": [
+        "Errors in complex number arithmetic during matrix multiplication (e.g., forgetting $i^2 = -1$).",
+        "Incorrectly identifying the cycle length or the specific pattern for $A^n=A$ after finding $A^4=I$. Always verify $A^1, A^2, A^3$ against A.",
+        "Off-by-one errors when counting the number of integers in a range (e.g., miscalculating the number of values for 'k').",
+        "Assuming $A^0 = A$ (it's $I$) or not checking $n=1$ separately when using $n=4k+r$ form."
+      ],
+      "confidence_level": 10,
+      "solution_quality_indicators": {
+        "completeness": 10,
+        "clarity": 10,
+        "mathematical_rigor": 10
+      },
+      "solution_type": "without_context",
+      "context_used": null
+    },
+    "solution_with_context": {
+      "approach": "The strategy involves calculating successive powers of matrix A ($A^2, A^3, A^4, \\ldots$) until a pattern emerges, specifically looking for $A^k = I$ (identity matrix). Once $A^k = I$ is established, the condition $A^n = A$ implies that $n$ must be of the form $mk+1$ (where $m$ is a non-negative integer), because $A^{mk+1} = (A^k)^m \\cdot A^1 = I^m \\cdot A = A$. Finally, we count the number of such 'n' values that fall within the specified range {1, 2, ..., 100}.",
+      "context_insights": "Both similar problems (Similarity Score: 0.981 and 0.98) are almost identical to the main problem. They explicitly state that calculating $A^4$ reveals it to be the identity matrix ($A^4 = I$). This insight is crucial as it directly guides the calculation steps and helps anticipate the key result. Furthermore, they outline that this leads to values of n in the form 1, 5, 9, ..., 97, and that there are 25 such values. This information directly informed the expected pattern and the final counting method.",
+      "steps": [
+        {
+          "step_number": 1,
+          "description": "Calculate $A^2$ to begin finding powers of A.",
+          "work": "$A = \\\\begin{pmatrix} 1+i & 1 \\\\ -i & 0 \\\\end{pmatrix}$\\n$A^2 = A \\\\cdot A = \\\\begin{pmatrix} 1+i & 1 \\\\ -i & 0 \\\\end{pmatrix} \\\\begin{pmatrix} 1+i & 1 \\\\ -i & 0 \\\\end{pmatrix}$\\n$A^2 = \\\\begin{pmatrix} (1+i)(1+i) + 1(-i) & (1+i)(1) + 1(0) \\\\ (-i)(1+i) + 0(-i) & (-i)(1) + 0(0) \\\\end{pmatrix}$\\n$A^2 = \\\\begin{pmatrix} (1 + 2i + i^2) - i & 1+i \\\\ (-i - i^2) & -i \\\\end{pmatrix}$\\nSince $i^2 = -1$:\\n$A^2 = \\\\begin{pmatrix} (1 + 2i - 1) - i & 1+i \\\\ (-i - (-1)) & -i \\\\end{pmatrix}$\\n$A^2 = \\\\begin{pmatrix} i & 1+i \\\\ 1-i & -i \\\\end{pmatrix}$",
+          "explanation": "This is the standard procedure for multiplying matrices. We substitute $i^2 = -1$ to simplify the complex number expressions.",
+          "similar_question_reference": "Similar Problem 1 and 2 implicitly follow this first step as part of their calculation to find $A^4$."
+        },
+        {
+          "step_number": 2,
+          "description": "Calculate $A^4$ based on the insight from similar problems that $A^4 = I$. It's more efficient to calculate $A^4 = A^2 \\\\cdot A^2$ than $A^3$ then $A^4$.",
+          "work": "$A^4 = A^2 \\\\cdot A^2 = \\\\begin{pmatrix} i & 1+i \\\\ 1-i & -i \\\\end{pmatrix} \\\\begin{pmatrix} i & 1+i \\\\ 1-i & -i \\\\end{pmatrix}$\\n$A^4 = \\\\begin{pmatrix} i(i) + (1+i)(1-i) & i(1+i) + (1+i)(-i) \\\\ (1-i)(i) + (-i)(1-i) & (1-i)(1+i) + (-i)(-i) \\\\end{pmatrix}$\\n$A^4 = \\\\begin{pmatrix} i^2 + (1^2 - i^2) & (i + i^2) + (-i - i^2) \\\\ (i - i^2) + (-i + i^2) & (1^2 - i^2) + i^2 \\\\end{pmatrix}$\\n$A^4 = \\\\begin{pmatrix} -1 + (1 - (-1)) & (i - 1) + (-i + 1) \\\\ (i - (-1)) + (-i + (-1)) & (1 - (-1)) + (-1) \\\\end{pmatrix}$\\n$A^4 = \\\\begin{pmatrix} -1 + 2 & 0 \\\\ (i + 1) + (-i - 1) & (1 + 1) - 1 \\\\end{pmatrix}$\\n$A^4 = \\\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\\\end{pmatrix} = I$",
+          "explanation": "We leveraged the knowledge from similar problems that $A^4$ is likely to be the identity matrix. Calculating $A^4$ as $(A^2)^2$ minimizes complex multiplications. The result confirms $A^4 = I$.",
+          "similar_question_reference": "Similar Problem 1 and 2 both state that $A^4 = I$. This step directly validates that key finding."
+        },
+        {
+          "step_number": 3,
+          "description": "Identify the pattern for which $A^n = A$ holds true.",
+          "work": "We have $A^4 = I$. We are looking for $A^n = A$.\\nFor $n=1$, $A^1 = A$, so $n=1$ is a solution.\\nSince $A^4 = I$, we can write:\\n$A^5 = A^4 \\\\cdot A = I \\\\cdot A = A$. So $n=5$ is a solution.\\n$A^9 = A^8 \\\\cdot A = (A^4)^2 \\\\cdot A = I^2 \\\\cdot A = I \\\\cdot A = A$. So $n=9$ is a solution.\\nIn general, for any non-negative integer $k$, if $n = 4k+1$, then $A^n = A^{4k+1} = (A^4)^k \\\\cdot A^1 = I^k \\\\cdot A = I \\\\cdot A = A$.\\nThus, $n$ must be of the form $4k+1$.",
+          "explanation": "The property $A^4=I$ implies that the powers of A cycle with a period of 4 (i.e., $A^m = A^{m \\\\pmod 4}$ if we define $A^0=I$). Therefore, $A^n = A$ is true when $n \\equiv 1 \\\\pmod 4$.",
+          "similar_question_reference": "Similar Problem 1 and 2 both explicitly state that 'Consequently, $A^5 = A, A^9 = A$, and so on.' This directly informs the derivation of the $4k+1$ pattern."
+        },
+        {
+          "step_number": 4,
+          "description": "Count the number of elements in the set { n ∈ {1,2,......,100} : $A^n$ = A}.",
+          "work": "We need to find the number of integers $n$ such that $n = 4k+1$ and $1 \\\\le n \\\\le 100$.\\nFor $k=0$, $n = 4(0)+1 = 1$.\\nFor $k=1$, $n = 4(1)+1 = 5$.\\nFor $k=2$, $n = 4(2)+1 = 9$.\\nWe need to find the maximum value of $k$ such that $4k+1 \\\\le 100$.\\n$4k \\\\le 99$\\n$k \\\\le \\\\frac{99}{4}$\\n$k \\\\le 24.75$\\nThe maximum integer value for $k$ is $24$.\\nSo, $k$ ranges from $0, 1, 2, \\\\ldots, 24$.\\nThe number of possible values for $k$ is $24 - 0 + 1 = 25$.\\nTherefore, there are 25 such values of $n$. The terms are $1, 5, 9, \\\\ldots, 4(24)+1 = 97$.",
+          "explanation": "This step involves setting up an inequality to find the range of integer values for $k$ and then counting them. This identifies all valid 'n' values within the given domain.",
+          "similar_question_reference": "Similar Problem 1 and 2 both conclude that 'The values of n for which $A^n = A$ are 1, 5, 9, ..., 97. The number of such values of n is 25.' This directly guided the counting methodology and confirmed the expected result."
+        }
+      ],
+      "final_answer": "25",
+      "key_concepts": [
+        "Matrix Multiplication",
+        "Powers of Matrices",
+        "Identity Matrix",
+        "Complex Numbers",
+        "Arithmetic Progression",
+        "Modular Arithmetic"
+      ],
+      "common_mistakes": [
+        "Arithmetic errors during matrix multiplication, especially with complex numbers.",
+        "Incorrectly identifying the period of the matrix powers if $A^k \\\\ne I$.",
+        "Miscounting the number of terms in the arithmetic progression (e.g., forgetting to include k=0 or miscalculating the last term)."
+      ],
+      "confidence_level": 10,
+      "solution_quality_indicators": {
+        "completeness": 10,
+        "clarity": 10,
+        "mathematical_rigor": 10
+      },
+      "context_utilization": {
+        "questions_referenced": 2,
+        "approach_adaptation": "The approaches from the similar problems were directly adopted. The most significant adaptation was confirming the calculation of $A^4=I$ rather than just assuming it, and then meticulously following the pattern identification and counting steps as suggested by the similar solutions.",
+        "context_helpfulness": 10
+      },
+      "solution_type": "with_context",
+      "context_used": [
+        {
+          "similar_question_text": "Let A = $\\begin{pmatrix} 1+i & 1 \\ -i & 0 \\end{pmatrix}$ where I = $\\sqrt{-1}$. Then, the number of elements in the set {n$\\in$ {1,2, ....., 100} : $A^n$ = A} is",
+          "similarity_score": 0.981,
+          "summarized_solution_approach": "The solution calculates $A^2$ and $A^4$. It finds that $A^4 = I$ (identity matrix). Consequently, $A^5 = A, A^9 = A$, and so on. The values of n for which $A^n = A$ form an arithmetic progression: n = 1, 5, 9, ..., 97. The number of terms in this sequence is then calculated, which gives the number of elements in the set."
+        },
+        {
+          "similar_question_text": "Let $$A = \\left( {\\matrix{\n   {1 + i} & 1  \\cr \n   { - i} & 0  \\cr \n\n } } \\right)$$ where $$i = \\sqrt { - 1} $$. Then, the number of elements in the set { n $$\\in$$ {1, 2, ......, 100} : A n = A } is ____________.",
+          "similarity_score": 0.98,
+          "summarized_solution_approach": "First, the solution calculates A^2 and A^4. It finds that A^4 equals the identity matrix I. Consequently, A^5 = A, A^9 = A, and so on. The values of n for which A^n = A are 1, 5, 9, ..., 97. The number of such values of n is 25."
+        }
+      ]
+    },
+    "comparative_analysis": {
+      "question_id": "006d7",
+      "subject": "Mathematics",
+      "timestamp": "2025-08-22T13:18:16.411519",
+      "solution_comparison": {
+        "completeness": {
+          "without_context": 10,
+          "with_context": 10,
+          "improvement": 0,
+          "improvement_percentage": 0.0
+        },
+        "clarity": {
+          "without_context": 10,
+          "with_context": 10,
+          "improvement": 0,
+          "improvement_percentage": 0.0
+        },
+        "mathematical_rigor": {
+          "without_context": 10,
+          "with_context": 10,
+          "improvement": 0,
+          "improvement_percentage": 0.0
+        },
+        "confidence_level": {
+          "without_context": 10,
+          "with_context": 10,
+          "improvement": 0,
+          "improvement_percentage": 0.0
+        }
+      },
+      "improvement_metrics": {
+        "solution_length_change": {
+          "without_steps": 7,
+          "with_steps": 4,
+          "step_count_change": -3
+        },
+        "concept_coverage": {
+          "without_concepts": 7,
+          "with_concepts": 6,
+          "additional_concepts": -1
+        },
+        "approach_sophistication": {
+          "context_utilization_score": 10,
+          "questions_referenced": 2,
+          "approach_adaptation_quality": 6.0
+        },
+        "relevance_correlation": {
+          "avg_similar_question_relevance": 10.0,
+          "solution_improvement_correlation": 0.0
+        }
+      },
+      "context_impact": {
+        "positive_impacts": [
+          "High context helpfulness",
+          "High relevance of similar questions"
+        ],
+        "negative_impacts": [],
+        "context_effectiveness": 10.0,
+        "similar_question_usage": {
+          "total_available": 2,
+          "actually_used": 2,
+          "usage_efficiency": 1.0
+        }
+      },
+      "recommendations": [
+        "Similar questions had minimal impact - consider refining selection strategy"
+      ]
+    },
+    "processing_status": "completed"
+  },
+  {
+    "question_id": "00b31",
+    "subject": "Mathematics",
+    "timestamp": "2025-08-22T13:18:16.414232",
+    "relevance_evaluation": {
+      "question_id": null,
+      "subject": "Mathematics",
+      "overall_score": 7.05,
+      "dimension_scores": {
+        "conceptual_similarity": 7.5,
+        "structural_similarity": 6.5,
+        "difficulty_alignment": 8.0,
+        "solution_transferability": 6.0
+      },
+      "individual_evaluations": [
+        {
+          "conceptual_similarity": {
+            "score": 9,
+            "reasoning": "Both the main question and the similar question test the fundamental concept of solving a first-order, first-degree ordinary differential equation using the variable separable method. They both require separating variables and then integrating functions of the form $\\int \\frac{x}{f(x^2)} dx$ or $\\int \\frac{x}{\\sqrt{f(x^2)}} dx$. The core principle of isolating variables and then performing integration remains identical."
+          },
+          "structural_similarity": {
+            "score": 9,
+            "reasoning": "The two questions exhibit very high structural similarity. Both are presented in the form $M(x,y) dx + N(x,y) dy = 0$, where $M(x,y)$ is a product of a function of $x$ and a function of $y$, and similarly for $N(x,y)$. Specifically, the main question is $(x\\sqrt{1+y^2}) dx + (y\\sqrt{1+x^2})dy=0$, and the similar question is $x (y² + 1) dx + y (x² + 1) dy = 0$. The only difference lies in the functional form of the expressions $(1+y^2)$ versus $\\sqrt{1+y^2}$ (and similarly for $x$), which is a minor variation in the structure of the terms rather than the overall equation form."
+          },
+          "difficulty_alignment": {
+            "score": 8,
+            "reasoning": "The difficulty levels are closely aligned. Both problems require a straightforward substitution ($u=1+x^2$ or $u=1+y^2$) after separating variables. The resulting integrals, $\\int u^{-1/2} du$ for the main question and $\\int u^{-1} du$ for the similar question, are both standard basic integrals. While the similar question involves an extra step of handling logarithmic properties and exponentiation to simplify the final solution, the core integration difficulty is comparable. The main question's solution is slightly more direct algebraically."
+          },
+          "solution_transferability": {
+            "score": 8,
+            "reasoning": "The solution method is highly transferable. The initial steps of recognizing the variable separable form, separating the variables, and then integrating both sides using a substitution method (specifically $u=1+x^2$ or $u=1+y^2$) are identical for both problems. The only part of the provided solution approach for the similar question that is not directly applicable to the main question is the explicit mention of 'logarithmic terms are simplified and combined' and 'exponentiating both sides', as the main question's integrals result in square root terms directly, not logarithms. However, the overall strategy of integration and simplification of the constant is completely transferable."
+          },
+          "overall_assessment": "This similar question is an excellent match for the main question. It perfectly captures the core mathematical concept of solving variable separable differential equations and features a highly analogous algebraic structure. The solution method is virtually identical, requiring only a minor adjustment in the specific type of integral (power rule vs. natural log) and subsequent simplification steps. It serves as a very effective practice problem for the main question.",
+          "improvement_suggestions": "To find an even better similar question, one should aim for an integral form that exactly matches the main question after substitution. For instance, a similar question where the integrals resolve to $u^{-1/2}$ (like $\\int \\frac{x}{\\sqrt{1+x^2}} dx$) rather than $u^{-1}$ (like $\\int \\frac{x}{1+x^2} dx$) would be ideal. An example could be using terms like $x\\sqrt{4+y^2}dx + y\\sqrt{4+x^2}dy=0$ to ensure the exact same integration pattern.",
+          "similar_question_index": 0,
+          "original_similarity_score": 0.9876
+        },
+        {
+          "conceptual_similarity": {
+            "score": 6,
+            "reasoning": "Both are first-order differential equations that require integration to find the solution. However, the specific underlying concepts for their initial transformation and the nature of the integrals are different. The main question is a direct separable differential equation. The similar question requires recognizing a specific exact differential form (d(xy)) which transforms it into a separable form involving a substitution, and then integrates to an inverse trigonometric function. While both are under the umbrella of first-order ODEs, the immediate conceptual 'trick' or method is distinct."
+          },
+          "structural_similarity": {
+            "score": 4,
+            "reasoning": "The structure of the equations is quite different. The main question is given in the form M(x,y)dx + N(x,y)dy = 0, where the variables are easily separable by inspection: (x/sqrt(1+x^2))dx = -(y/sqrt(1+y^2))dy. The similar question is given in a form where (xdy + ydx) term is prominent, strongly hinting at the product rule differential d(xy). The presence of square roots is common, but their arguments (1+y^2 vs 1-x^2y^2) and how they fit into the overall structure are different, leading to different solution paths."
+          },
+          "difficulty_alignment": {
+            "score": 8,
+            "reasoning": "Both questions present a moderate level of difficulty for students familiar with differential equations. Each requires a specific recognition (direct separation for the main question, recognition of d(xy) for the similar question) and then the application of standard integration techniques. The integrals involved are common (u-substitution for sqrt(1+x^2) vs. standard inverse sine integral). Neither question appears significantly harder or easier than the other, assuming the necessary background knowledge."
+          },
+          "solution_transferability": {
+            "score": 4,
+            "reasoning": "The high-level principle of 'rearrange and integrate' is transferable. However, the specific solution steps and required 'tricks' are not. For the main question, one must directly separate variables and apply a specific substitution for integration (u=1+x^2). For the similar question, one must recognize d(xy) and then apply a different substitution (u=xy) leading to an inverse trigonometric integral. A student who masters the solution to the similar question would not gain specific insight into the initial separation strategy or the integral form required for the main question, beyond general DE solving principles."
+          },
+          "overall_assessment": "This similar question is only moderately helpful for practicing the main question. While both are first-order differential equations of comparable difficulty and require integration, they differ significantly in their initial setup and the specific conceptual steps needed to solve them. The main question is a direct separable equation, whereas the similar question requires the recognition of a specific exact differential form (d(xy)) and leads to a different type of integral (inverse sine). Therefore, the specific problem-solving techniques developed for one would not directly transfer to the other.",
+          "improvement_suggestions": "To find better similar questions for the main question, focus on problems that are also directly separable differential equations. Prioritize questions where the integral forms after separation are similar to those in the main question (e.g., involving algebraic functions under square roots that resolve with simple u-substitution). For instance, a question like `(x/sqrt(1-x^2))dx + (y/sqrt(1-y^2))dy = 0` would be a much closer match, as it maintains the separable structure and involves a similar integral technique (substitution for 1-x^2/y^2).",
+          "similar_question_index": 1,
+          "original_similarity_score": 0.9886
+        }
+      ],
+      "recommendations": []
+    },
+    "solution_without_context": {
+      "approach": "The given differential equation is a first-order ordinary differential equation. We will identify if it is a separable equation, which allows us to isolate terms involving 'x' with 'dx' and terms involving 'y' with 'dy' on opposite sides of the equation. Once separated, we will integrate both sides to find the general solution.",
+      "steps": [
+        {
+          "step_number": 1,
+          "description": "Rewrite the given differential equation and identify its type.",
+          "work": "The given differential equation is: \\n$(x\\\\sqrt{1+y^2}) dx + (y\\\\sqrt{1+x^2})dy=0$\\n\\nRearrange the equation to isolate terms:",
+          "explanation": "Our first step is to manipulate the equation to see if we can separate the variables. This means getting all 'x' terms and 'dx' on one side, and all 'y' terms and 'dy' on the other side."
+        },
+        {
+          "step_number": 2,
+          "description": "Separate the variables.",
+          "work": "$(x\\\\sqrt{1+y^2}) dx = - (y\\\\sqrt{1+x^2})dy$\\n\\nTo separate the variables, divide both sides by $\\\\sqrt{1+x^2}$ and $\\\\sqrt{1+y^2}$:\\n$\\\\frac{x}{\\\\sqrt{1+x^2}} dx = - \\\\frac{y}{\\\\sqrt{1+y^2}} dy$",
+          "explanation": "By dividing by the appropriate terms, we successfully separated the variables. All 'x' related terms are now with 'dx' on the left side, and all 'y' related terms are with 'dy' on the right side. This confirms that the equation is indeed a separable differential equation."
+        },
+        {
+          "step_number": 3,
+          "description": "Integrate both sides of the separated equation.",
+          "work": "We need to integrate both sides:\\n$\\\\int \\\\frac{x}{\\\\sqrt{1+x^2}} dx = \\\\int - \\\\frac{y}{\\\\sqrt{1+y^2}} dy$\\n\\nLet's evaluate the left integral: $\\\\int \\\\frac{x}{\\\\sqrt{1+x^2}} dx$\\nLet $u = 1+x^2$. Then $du = 2x dx \\\\implies x dx = \\\\frac{1}{2} du$.\\nSo, $\\\\int \\\\frac{1}{\\\\sqrt{u}} \\\\frac{1}{2} du = \\\\frac{1}{2} \\\\int u^{-1/2} du = \\\\frac{1}{2} \\\\frac{u^{1/2}}{1/2} + C_1 = u^{1/2} + C_1 = \\\\sqrt{1+x^2} + C_1$.\\n\\nNow, let's evaluate the right integral: $\\\\int - \\\\frac{y}{\\\\sqrt{1+y^2}} dy$\\nLet $v = 1+y^2$. Then $dv = 2y dy \\\\implies y dy = \\\\frac{1}{2} dv$.\\nSo, $\\\\int - \\\\frac{1}{\\\\sqrt{v}} \\\\frac{1}{2} dv = - \\\\frac{1}{2} \\\\int v^{-1/2} dv = - \\\\frac{1}{2} \\\\frac{v^{1/2}}{1/2} + C_2 = - v^{1/2} + C_2 = - \\\\sqrt{1+y^2} + C_2$.",
+          "explanation": "We integrate each side independently. For both integrals, a substitution method (u-substitution) is effective. For the left side, we let $u=1+x^2$. For the right side, we let $v=1+y^2$. After performing the substitution and integration, we revert back to the original variables and include constants of integration for each side."
+        },
+        {
+          "step_number": 4,
+          "description": "Combine the integrated results and simplify to find the general solution.",
+          "work": "Equating the results from Step 3:\\n$\\\\sqrt{1+x^2} + C_1 = - \\\\sqrt{1+y^2} + C_2$\\n\\nRearrange the terms to group the dependent and independent variables together:\\n$\\\\sqrt{1+x^2} + \\\\sqrt{1+y^2} = C_2 - C_1$\\n\\nLet $C = C_2 - C_1$, where $C$ is an arbitrary constant.\\nTherefore, the general solution is:\\n$\\\\sqrt{1+x^2} + \\\\sqrt{1+y^2} = C$",
+          "explanation": "After integrating both sides, we combine the constants of integration into a single arbitrary constant, 'C'. This final expression represents the general solution to the given differential equation."
+        }
+      ],
+      "final_answer": "अवकल समीकरण का हल $\\\\sqrt{1+x^2} + \\\\sqrt{1+y^2} = C$ है। (The solution to the differential equation is $\\\\sqrt{1+x^2} + \\\\sqrt{1+y^2} = C$.)",
+      "key_concepts": [
+        "Separable Differential Equations",
+        "Integration by Substitution (u-substitution)",
+        "General Solution of Differential Equations",
+        "Constant of Integration"
+      ],
+      "common_mistakes": [
+        "Incorrectly separating variables, leading to an integral that cannot be solved easily or correctly.",
+        "Errors in the integration process, especially with the power rule for fractional exponents or sign errors.",
+        "Forgetting to include the constant of integration, which is essential for a general solution.",
+        "Algebraic errors when combining or rearranging terms during the simplification process."
+      ],
+      "confidence_level": 10,
+      "solution_quality_indicators": {
+        "completeness": 10,
+        "clarity": 10,
+        "mathematical_rigor": 10
+      },
+      "solution_type": "without_context",
+      "context_used": null
+    },
+    "solution_with_context": {
+      "approach": "The given differential equation is of the variable separable type. The strategy will be to first rearrange the equation to separate the variables, such that all terms involving 'x' are grouped with 'dx' and all terms involving 'y' are grouped with 'dy'. After successfully separating the variables, both sides of the equation will be integrated. The integration step will involve using a substitution method for expressions of the form \\\\( \\\\frac{z}{\\\\sqrt{1+z^2}} \\\\). Finally, the constants of integration obtained from each integral will be combined into a single arbitrary constant to present the general solution.",
+      "context_insights": "Similar Problem 1, 'x (y2 + 1) dx + y (x² + 1) dy = 0', provided the most direct guidance for solving the main problem. The structure of the main problem, \\\\( (x\\\\sqrt{1+y^2}) dx + (y\\\\sqrt{1+x^2})dy=0 \\\\), is highly analogous to Similar Problem 1, where functions of y multiply dx and functions of x multiply dy. The solution approach for Similar Problem 1 explicitly details using the 'variable separable method' and integrating using substitution. This strongly indicated that the main problem could be solved by the exact same strategy: separating variables, then integrating each side using substitution, and finally combining constants. Similar Problem 2's approach, which focuses on recognizing an exact differential \\\\( d(xy) \\\\), was considered but deemed not applicable as the main problem's structure does not exhibit the \\\\( xdy + ydx \\\\) form.",
+      "steps": [
+        {
+          "step_number": 1,
+          "description": "Identify and Separate Variables",
+          "work": "Given differential equation:\\n\\\\( (x\\\\sqrt{1+y^2}) dx + (y\\\\sqrt{1+x^2})dy=0 \\\\)\\n\\nTo separate the variables, divide the entire equation by \\\\( \\\\sqrt{1+x^2}\\\\sqrt{1+y^2} \\\\):\\n\\\\( \\\\frac{x\\\\sqrt{1+y^2}}{\\\\sqrt{1+x^2}\\\\sqrt{1+y^2}} dx + \\\\frac{y\\\\sqrt{1+x^2}}{\\\\sqrt{1+x^2}\\\\sqrt{1+y^2}}dy=0 \\\\)\\n\\nThis simplifies to:\\n\\\\( \\\\frac{x}{\\\\sqrt{1+x^2}} dx + \\\\frac{y}{\\\\sqrt{1+y^2}}dy=0 \\\\)",
+          "explanation": "This step is crucial for solving variable separable differential equations. It transforms the equation into a form where each term contains only one variable and its differential, making it directly integrable. This aligns with the 'variable separable method' outlined in Similar Problem 1.",
+          "similar_question_reference": "Similar Problem 1: 'First, the variables are separated to have x terms on one side and y terms on the other.'"
+        },
+        {
+          "step_number": 2,
+          "description": "Integrate Both Sides",
+          "work": "Now, integrate both sides of the separated equation:\\n\\\\( \\\\int \\\\frac{x}{\\\\sqrt{1+x^2}} dx + \\\\int \\\\frac{y}{\\\\sqrt{1+y^2}}dy = \\\\int 0 \\\\)\\n\\nLet's evaluate the integral \\\\( \\\\int \\\\frac{x}{\\\\sqrt{1+x^2}} dx \\\\):\\nLet \\\\( u = 1+x^2 \\\\). Then \\\\( du = 2x dx \\\\), which implies \\\\( x dx = \\\\frac{1}{2} du \\\\).\\nSubstituting these into the integral:\\n\\\\( \\\\int \\\\frac{1}{\\\\sqrt{u}} \\\\frac{1}{2} du = \\\\frac{1}{2} \\\\int u^{-1/2} du \\\\)\\n\\\\( = \\\\frac{1}{2} \\\\left( \\\\frac{u^{1/2}}{1/2} \\\\right) + C_1 = u^{1/2} + C_1 = \\\\sqrt{1+x^2} + C_1 \\\\)\\n\\nSimilarly, for the integral \\\\( \\\\int \\\\frac{y}{\\\\sqrt{1+y^2}} dy \\\\):\\nLet \\\\( v = 1+y^2 \\\\). Then \\\\( dv = 2y dy \\\\), which implies \\\\( y dy = \\\\frac{1}{2} dv \\\\).\\nSubstituting these into the integral:\\n\\\\( \\\\int \\\\frac{1}{\\\\sqrt{v}} \\\\frac{1}{2} dv = \\\\frac{1}{2} \\\\int v^{-1/2} dv \\\\)\\n\\\\( = \\\\frac{1}{2} \\\\left( \\\\frac{v^{1/2}}{1/2} \\\\right) + C_2 = v^{1/2} + C_2 = \\\\sqrt{1+y^2} + C_2 \\\\)\\n\\nCombining the results, the integrated equation is:\\n\\\\( \\\\sqrt{1+x^2} + C_1 + \\\\sqrt{1+y^2} + C_2 = C_3 \\\\)",
+          "explanation": "After separating variables, the next step is to integrate each side to reverse the differentiation process. The substitution method is used because the numerator is the derivative (or a scalar multiple of the derivative) of the term inside the square root in the denominator, simplifying the integral into a standard power rule form. This directly follows the approach of Similar Problem 1.",
+          "similar_question_reference": "Similar Problem 1: 'Then, both sides are integrated, using substitution to solve the integrals.'"
+        },
+        {
+          "step_number": 3,
+          "description": "Combine Constants and Present Final Solution",
+          "work": "Rearrange the equation and combine the constants of integration:\\n\\\\( \\\\sqrt{1+x^2} + \\\\sqrt{1+y^2} = C_3 - C_1 - C_2 \\\\)\\n\\nLet \\\\( C = C_3 - C_1 - C_2 \\\\) be a single arbitrary constant.\\n\\nTherefore, the general solution is:\\n\\\\( \\\\sqrt{1+x^2} + \\\\sqrt{1+y^2} = C \\\\)",
+          "explanation": "All arbitrary constants resulting from indefinite integration can be consolidated into a single constant. This simplifies the expression and represents the general solution of the differential equation, encompassing all possible particular solutions.",
+          "similar_question_reference": "Similar Problem 1: 'The logarithmic terms are simplified and combined using logarithm properties. Finally, the equation is converted from logarithmic to algebraic form by exponentiating both sides, resulting in the general solution.' While our problem doesn't involve logarithms, the principle of combining constants and simplifying the final form is identical."
+        }
+      ],
+      "final_answer": "\\\\( \\\\sqrt{1+x^2} + \\\\sqrt{1+y^2} = C \\\\)",
+      "key_concepts": [
+        "Variable Separable Differential Equations",
+        "Integration by Substitution",
+        "Indefinite Integration",
+        "General Solution of a Differential Equation"
+      ],
+      "common_mistakes": [
+        "Failure to correctly separate variables, leading to an intractable form for integration.",
+        "Errors in applying the substitution method for integration, particularly in managing the differential (e.g., missing the factor of 1/2 from du = 2xdx).",
+        "Forgetting to include the constant of integration, or incorrectly combining multiple constants.",
+        "Algebraic errors when rearranging terms or simplifying expressions."
+      ],
+      "confidence_level": 9,
+      "solution_quality_indicators": {
+        "completeness": 10,
+        "clarity": 10,
+        "mathematical_rigor": 9
+      },
+      "context_utilization": {
+        "questions_referenced": 1,
+        "approach_adaptation": "The approach from Similar Problem 1 (variable separation, integration by substitution, and combination of constants) was directly applied to the main problem without any significant adaptation, as the problem's structure perfectly matched the conditions for this method.",
+        "context_helpfulness": 10
+      },
+      "solution_type": "with_context",
+      "context_used": [
+        {
+          "similar_question_text": "Question Text::\n            x (y2 + 1) dx + y (x² + 1) dy = 0\n\n            \n            {\"goemetric_relationships\":[],\"labels_and_symbols\":[],\"spatial_arrangements\":[]}",
+          "similarity_score": 0.9876,
+          "summarized_solution_approach": "The solution uses the variable separable method to solve the differential equation. First, the variables are separated to have x terms on one side and y terms on the other. Then, both sides are integrated, using substitution to solve the integrals. The logarithmic terms are simplified and combined using logarithm properties. Finally, the equation is converted from logarithmic to algebraic form by exponentiating both sides, resulting in the general solution."
+        },
+        {
+          "similar_question_text": "The solution of the differential equation\n x dy + y dx - \\sqrt{1-x^{2}y^{2}}dx = 0 is",
+          "similarity_score": 0.9886,
+          "summarized_solution_approach": "The given differential equation is solved by rearranging the terms and integrating. First, the equation is rewritten as \\( \\frac{xdy+ydx}{\\sqrt{1-x^{2}y^{2}}} = dx \\). Noticing that \\( xdy + ydx = d(xy) \\), the equation becomes \\( \\frac{d(xy)}{\\sqrt{1-(xy)^{2}}} = dx \\). Both sides are then integrated, yielding \\( sin^{-1}(xy) = x + c \\). Finally, solving for \\( xy \\), we get the solution \\( xy = sin(x + c) \\)."
+        }
+      ]
+    },
+    "comparative_analysis": {
+      "question_id": "00b31",
+      "subject": "Mathematics",
+      "timestamp": "2025-08-22T13:19:25.998035",
+      "solution_comparison": {
+        "completeness": {
+          "without_context": 10,
+          "with_context": 10,
+          "improvement": 0,
+          "improvement_percentage": 0.0
+        },
+        "clarity": {
+          "without_context": 10,
+          "with_context": 10,
+          "improvement": 0,
+          "improvement_percentage": 0.0
+        },
+        "mathematical_rigor": {
+          "without_context": 10,
+          "with_context": 9,
+          "improvement": -1,
+          "improvement_percentage": -10.0
+        },
+        "confidence_level": {
+          "without_context": 10,
+          "with_context": 9,
+          "improvement": -1,
+          "improvement_percentage": -10.0
+        }
+      },
+      "improvement_metrics": {
+        "solution_length_change": {
+          "without_steps": 4,
+          "with_steps": 3,
+          "step_count_change": -1
+        },
+        "concept_coverage": {
+          "without_concepts": 4,
+          "with_concepts": 4,
+          "additional_concepts": 0
+        },
+        "approach_sophistication": {
+          "context_utilization_score": 10,
+          "questions_referenced": 1,
+          "approach_adaptation_quality": 6.0
+        },
+        "relevance_correlation": {
+          "avg_similar_question_relevance": 7.05,
+          "solution_improvement_correlation": 0.0027333333333333333
+        }
+      },
+      "context_impact": {
+        "positive_impacts": [
+          "High context helpfulness",
+          "High relevance of similar questions"
+        ],
+        "negative_impacts": [],
+        "context_effectiveness": 7.82,
+        "similar_question_usage": {
+          "total_available": 2,
+          "actually_used": 1,
+          "usage_efficiency": 0.5
+        }
+      },
+      "recommendations": [
+        "Similar questions had minimal impact - consider refining selection strategy"
+      ]
+    },
+    "processing_status": "completed"
+  },
+  {
+    "question_id": "0159a",
+    "subject": "Mathematics",
+    "timestamp": "2025-08-22T13:19:25.998946",
+    "relevance_evaluation": {
+      "question_id": null,
+      "subject": "Mathematics",
+      "overall_score": 1.68,
+      "dimension_scores": {
+        "conceptual_similarity": 1.5,
+        "structural_similarity": 1.0,
+        "difficulty_alignment": 4.0,
+        "solution_transferability": 0.5
+      },
+      "individual_evaluations": [
+        {
+          "conceptual_similarity": {
+            "score": 1,
+            "reasoning": "The underlying concepts are vastly different. The Main Question involves symbolic differentiation of a complex series of rational functions, likely requiring sophisticated algebraic simplification (e.g., recognizing that the series `y` simplifies to `x^n / ((x-x_1)...(x-x_n))`) followed by logarithmic differentiation and careful manipulation of sums. It tests understanding of rational functions, series identities, and advanced differentiation techniques. The Similar Question, on the other hand, involves repeated differentiation of a simple polynomial (`f(x) = x^n`), evaluation of these derivatives at a specific point (`x=1`), and then recognizing the sum as a specific instance of a Taylor series expansion or binomial theorem. While both involve 'derivatives' and 'sums', the *nature* of the functions, the *type* of differentiation, and the *purpose* of the summation (proving an identity versus evaluating a numerical value) are fundamentally distinct. There is no shared 'deep' mathematical concept."
+          },
+          "structural_similarity": {
+            "score": 1,
+            "reasoning": "The structural resemblance is minimal. The Main Question defines a complex function `y` as a series of `(n+1)` terms, each being a complicated rational expression involving `x` and `x_i`s. It then asks to prove an identity for its derivative `dy/dx` in terms of `y` itself and another sum of rational expressions. The Similar Question defines a simple power function `f(x) = x^n` and asks to evaluate a specific numerical sum involving its *r*-th order derivatives evaluated at `x=1` and divided by `r!`. The forms of the functions, the terms in the series/sums, and the nature of the output (an algebraic identity vs. a numerical value) are entirely different. The only shared structural element is the presence of a 'sum' and 'derivatives', but the specifics of these elements bear no analogy."
+          },
+          "difficulty_alignment": {
+            "score": 2,
+            "reasoning": "The Main Question is significantly more difficult. Solving it requires advanced insight, such as recognizing that the initial series for `y` can be simplified algebraically to `x^n / Product(x-x_i)`, and then applying logarithmic differentiation. This involves non-trivial algebraic manipulation and a higher-level differentiation technique. The Similar Question is of moderate difficulty. It requires routine calculations of polynomial derivatives, careful evaluation at a point, and then the crucial recognition of a common series pattern (the binomial expansion). While this recognition is a key step, the computational and conceptual complexity is considerably lower than the Main Question's multi-step proof involving intricate functions."
+          },
+          "solution_transferability": {
+            "score": 0,
+            "reasoning": "There is no solution transferability. The solution approach for the Similar Question involves: 1) repeatedly differentiating a simple polynomial `f(x) = x^n`, 2) evaluating these derivatives at `x=1`, and 3) recognizing the resulting sum as the binomial expansion `(1+1)^n`. The Main Question's solution, as analyzed, requires: 1) a non-trivial algebraic simplification/proof that `y` itself can be expressed in a much simpler product form, 2) applying logarithmic differentiation to this simplified form, and 3) algebraic manipulation to match the target derivative expression. None of the steps or techniques used in the Similar Question's solution (repeated polynomial differentiation, evaluation at a point, binomial theorem recognition) are applicable or provide any meaningful insight or tools for solving the Main Question. The methods are entirely distinct."
+          },
+          "overall_assessment": "This similar question is highly unhelpful. It shares almost no conceptual, structural, or methodological similarity with the main question. While both involve 'derivatives' and 'sums', these are superficial resemblances. The main question delves into complex rational functions, series identities, and advanced differentiation (logarithmic differentiation), aiming for an algebraic proof. The similar question is a straightforward application of repeated polynomial differentiation, evaluation, and recognition of a specific combinatorial sum (binomial series). The difficulty levels are also misaligned, with the main question being significantly more challenging.",
+          "improvement_suggestions": "To find better similar questions for the Main Question, one should look for problems that involve:\\n1.  Differentiation of complex series, particularly those involving rational functions or products/quotients.\\n2.  Problems that can be solved effectively using logarithmic differentiation.\\n3.  Problems that require proving an identity involving derivatives, especially if the function itself has a hidden algebraic simplification or a recursive structure.\\n4.  Questions involving series that reduce to a simpler form (e.g., telescoping sums, specific partial fraction decompositions) before differentiation.\\n\\nExamples of more relevant topics would be: differentiating series, logarithmic differentiation of products/quotients, problems involving 'telescoping' sums or products, or identities related to rational function decompositions (like Lagrange interpolation basis polynomials, though perhaps simpler here).",
+          "similar_question_index": 0,
+          "original_similarity_score": 0.9678
+        },
+        {
+          "conceptual_similarity": {
+            "score": 2,
+            "reasoning": "Both questions involve the concept of differentiation of a function that depends on a parameter 'n'. However, the underlying conceptual principles are quite different. The MAIN QUESTION involves differentiating a complex algebraic series that simplifies into a rational function, typically solved using algebraic manipulation (recognizing a specific identity for the sum) followed by logarithmic differentiation. The SIMILAR QUESTION involves differentiating a recursively defined transcendental function (a tower of exponentials), which primarily requires repeated application of the chain rule and pattern recognition for derivatives of nested functions. The nature of the functions and the most efficient differentiation techniques are fundamentally distinct."
+          },
+          "structural_similarity": {
+            "score": 1,
+            "reasoning": "The structural definitions of the functions are vastly different. In the MAIN QUESTION, 'y' is defined as an explicit finite *sum* of (n+1) terms, where each term is a rational function involving products of linear factors in the denominator. The proof target for 'dy/dx' is also a sum of rational terms multiplied by y/x. In contrast, the SIMILAR QUESTION defines 'f_n(x)' *recursively* as a composition of functions (a tower of exponentials). The derivative 'd/dx f_n(x)' is found as a *product* of the functions themselves. While both involve a parameter 'n' and a derivative, the internal structure of the function definition (sum vs. recursive composition) and the form of the derivative (sum of algebraic terms vs. product of exponential terms) bear very little resemblance."
+          },
+          "difficulty_alignment": {
+            "score": 6,
+            "reasoning": "Both questions are challenging and require advanced problem-solving skills beyond basic differentiation. The MAIN QUESTION's difficulty lies in first recognizing a non-trivial algebraic identity to simplify the series for 'y' into a compact rational form, and then applying logarithmic differentiation and algebraic manipulation. The SIMILAR QUESTION's difficulty lies in systematically applying the chain rule for nested functions multiple times and identifying a general pattern for the derivative. Both require multi-step reasoning and pattern recognition, but the nature of the pattern and the specific calculus techniques are different. They are both suitable for advanced calculus students, so the 'level' of difficulty is somewhat aligned, even if the 'type' of difficulty isn't."
+          },
+          "solution_transferability": {
+            "score": 1,
+            "reasoning": "There is virtually no direct transferability of solution methods. The main question requires algebraic simplification of a series (e.g., recognizing it as a telescoping sum or a specific rational function expansion) followed by logarithmic differentiation. The similar question requires repeated application of the chain rule to a recursively defined function and identifying a pattern for the derivative. No specific formula, algebraic trick, or step-by-step technique from one solution could be meaningfully applied to the other. The abstract idea of 'finding a pattern' is too general to count as significant transferability."
+          },
+          "overall_assessment": "This similar question is not helpful as a practice or conceptual aid for the main question. While both involve differentiation and problems generalized by a parameter 'n', their core mathematical concepts, functional structures, and solution techniques are fundamentally different. The initial similarity score of 0.9632 is grossly inaccurate. The main question tests algebraic series simplification and logarithmic differentiation of rational functions, whereas the similar question tests recursive function differentiation using the chain rule for exponential functions.",
+          "improvement_suggestions": "To find better similar questions for the MAIN QUESTION, look for problems that involve:\\n1. Differentiation of complex rational functions, especially those that can be simplified or are given in a form that suggests logarithmic differentiation (e.g., products or quotients of many terms).\\n2. Summation of series that simplify into a known function (like telescoping series, or specific rational function expansions).\\n3. Proofs involving derivatives of functions defined as series or products.\\n\\nExamples of better similar questions might involve differentiating a function like `y = (x-a1)(x-a2)...(x-an) / (x-b1)(x-b2)...(x-bm)` or a function `y = 1 + x/1! + x(x-1)/2! + ...` if it simplifies, and then asking for dy/dx.",
+          "similar_question_index": 1,
+          "original_similarity_score": 0.9632
+        }
+      ],
+      "recommendations": [
+        "Find questions that test the same core concepts/principles",
+        "Look for questions with similar problem structure and format",
+        "Ensure similar questions match the difficulty level",
+        "Select questions whose solution methods can be directly applied",
+        "Consider expanding the search criteria for better similar questions"
+      ]
+    },
+    "solution_without_context": null,
+    "solution_with_context": null,
+    "comparative_analysis": null,
+    "processing_status": "failed",
+    "error": "Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 1."
+  },
+  {
+    "question_id": "015c4",
+    "subject": "Physics",
+    "timestamp": "2025-08-22T13:20:42.127931",
+    "relevance_evaluation": {
+      "question_id": null,
+      "subject": "Physics",
+      "overall_score": 4.72,
+      "dimension_scores": {
+        "conceptual_similarity": 6.5,
+        "structural_similarity": 5.0,
+        "difficulty_alignment": 4.0,
+        "solution_transferability": 2.0
+      },
+      "individual_evaluations": [
+        {
+          "conceptual_similarity": {
+            "score": 6,
+            "reasoning": "Both questions test the concept of relative velocity in the context of a river-boat problem, involving the decomposition of velocities into components (across the river and along the river). However, they represent two fundamentally different scenarios within this topic. The Main Question describes a boat heading perpendicular to the bank *relative to the water* ('sailing boat at a speed 40 km/hr normal to bank'), which is the 'shortest time' scenario. The Similar Question describes a boat needing to cross *directly* across the river ('if it has to cross the river directly on the AB line'), which is the 'shortest path' scenario. While the overarching concept of relative velocity is the same, the specific application and the vector diagram that needs to be set up are distinct for these two cases."
+          },
+          "structural_similarity": {
+            "score": 5,
+            "reasoning": "Both problems involve a river, a boat, and ask for the time to cross. They both provide speeds and implicitly/explicitly a width. However, their internal structure differs significantly. The Main Question is a direct application of t = width / (boat speed perpendicular to bank, relative to water). The Similar Question requires an additional step of finding the angle at which the boat must be steered upstream to counteract the current, and then calculating the effective perpendicular velocity using trigonometry (V_eff = V_boat_relative_to_water * cos(angle)). The Main Question provides numerical values, while the Similar Question uses symbolic variables and a ratio, which changes the solution's structural complexity."
+          },
+          "difficulty_alignment": {
+            "score": 4,
+            "reasoning": "The Main Question is of a lower difficulty. It directly gives the boat's speed perpendicular to the bank (relative to water), making the calculation for crossing time a simple division. The river's speed is effectively a distracter for this specific question (though relevant for calculating drift). The Similar Question is more difficult. It requires understanding how to achieve a direct crossing, which involves setting up a vector triangle, using trigonometric relationships (like Vb sin(theta) = Vw) to find the angle, and then calculating the effective perpendicular velocity (Vb cos(theta)). This involves more steps and a deeper conceptual understanding of vector addition to achieve a specific resultant velocity."
+          },
+          "solution_transferability": {
+            "score": 1,
+            "reasoning": "The solution method from the Similar Question is not meaningfully transferable to the Main Question. The Main Question's solution is t = Width / (Boat speed normal to bank relative to water) = 0.5 km / 40 km/hr. The Similar Question's solution involves calculating an angle (theta = 30 degrees) and using V_B cos(theta) for the effective crossing speed. Applying this logic to the Main Question would be incorrect. In the Main Question, the boat's velocity *relative to water* is already perpendicular to the bank, and that's the velocity component directly used for crossing time. There is no need to calculate an angle to compensate for the current for the *crossing time* itself, as the boat's heading is fixed perpendicular to the bank."
+          },
+          "overall_assessment": "This 'similar question' is not particularly helpful for the 'main question'. While both belong to the 'river-boat problems' category, they represent two distinct and common scenarios ('shortest time' vs. 'shortest path'). The conceptual and structural differences lead to different solution approaches and difficulty levels. Trying to use the solution method from the similar question for the main question would likely lead to confusion or an incorrect answer, as it addresses a different problem setup and objective.",
+          "improvement_suggestions": "To find better similar questions, focus on problems that specifically ask for the time taken to cross a river when the boat is steered *perpendicular to the bank relative to the water*. The river current's speed should be present, but its primary effect in such a question should be to cause drift, not to require an upstream heading for crossing time calculation. An ideal similar question would also use numerical values rather than abstract variables to maintain difficulty alignment. Example: 'A river is 0.8 km wide and flows at 5 km/hr. A boat can travel at 12 km/hr in still water. If the boatman steers the boat directly across the river (perpendicular to the current), what is the time taken to cross?'",
+          "similar_question_index": 0,
+          "original_similarity_score": 0.9747
+        },
+        {
+          "conceptual_similarity": {
+            "score": 7,
+            "reasoning": "Both questions fundamentally test the concept of relative velocity in two dimensions, specifically the motion of a boat in a river. They involve understanding how the boat's velocity relative to the water, the river's velocity, and the resultant velocity of the boat relative to the ground are related. The main question focuses on calculating the time to cross when the boat aims perpendicular to the bank, emphasizing that the time component is independent of the river's flow. The similar question, however, deals with crossing the river along the 'shortest possible path,' which implies a different setup where the boat aims upstream to achieve a net velocity purely perpendicular to the banks. While the specific scenarios and the quantity to be found differ, the core principle of vector addition/subtraction for velocities in a river is common."
+          },
+          "structural_similarity": {
+            "score": 5,
+            "reasoning": "Both questions present a scenario of a boat crossing a river, providing parameters like river width, boat speed, and river speed, and asking to find another parameter. However, the specific information given and requested are different. The main question provides the boat's speed relative to water perpendicular to the bank and asks for crossing time. The similar question provides the boat's speed in still water, the crossing time, and a condition ('shortest possible path'), and asks for the river's speed. This inversion of knowns/unknowns, combined with the different explicit conditions for the boat's path, makes their structural form analogous but not directly parallel. The main question is a direct calculation for time, while the similar question requires an intermediate calculation and then an application of the Pythagorean theorem."
+          },
+          "difficulty_alignment": {
+            "score": 4,
+            "reasoning": "The main question is relatively straightforward, primarily testing the understanding that the time to cross a river depends only on the component of the boat's velocity perpendicular to the river flow and is independent of the river's current. It's a single-step calculation (time = width / perpendicular velocity). The similar question, however, is more complex. It requires interpreting the condition 'shortest possible path,' which implies aiming the boat upstream at a specific angle to counteract the river's flow, resulting in a net velocity purely perpendicular to the banks. This then necessitates using the Pythagorean theorem to relate the boat's speed in still water, the river's speed, and the resultant perpendicular crossing speed. Thus, the similar question involves more conceptual steps and mathematical manipulation, making it significantly more difficult."
+          },
+          "solution_transferability": {
+            "score": 3,
+            "reasoning": "The solution approach for the similar question calculates a velocity component (V_b = y/t, referring to the resultant velocity perpendicular to the bank) and then uses the Pythagorean theorem (V_r = sqrt((V_br)^2 - (V_b)^2)) to find the river velocity under the 'shortest path' condition. The main question, however, is a direct calculation of time where the boat's velocity component perpendicular to the bank is explicitly given. The formula for the main question would simply be \\( t = \\frac{Width}{V_{boat, normal}} \\). While the term 'V_b = y/t' is a rearrangement of the main question's core principle, the subsequent application of the Pythagorean theorem to find the river velocity is not relevant to solving the main question's query about time to cross. Therefore, the detailed steps of the similar question's solution approach are not meaningfully transferable or directly applicable to solving the main question."
+          },
+          "overall_assessment": "This similar question is partially helpful as it addresses the same core physics topic of relative velocity in a river-boat scenario. However, its specific problem setup, the 'shortest path' condition, and the target variable (river speed vs. crossing time) lead to a significantly different problem structure and a higher difficulty level. The provided solution approach for the similar question is not directly applicable to solving the main question, which is a much simpler, single-step calculation.",
+          "improvement_suggestions": "To find better similar questions, one should prioritize questions that: 1) Directly ask for the time taken to cross the river. 2) Provide the boat's speed relative to the water when moving perpendicular to the bank (or in still water) and the river's width. 3) Have a similar difficulty level, ideally a direct application of the formula t = Width / (boat's velocity component perpendicular to the bank). A better similar question would be: 'A boat moves at 40 km/hr relative to the water, directed perpendicular to the banks of a river. If the river is 0.5 km wide, how long will it take the boat to cross the river?'",
+          "similar_question_index": 1,
+          "original_similarity_score": 0.9748
+        }
+      ],
+      "recommendations": [
+        "Look for questions with similar problem structure and format",
+        "Ensure similar questions match the difficulty level",
+        "Select questions whose solution methods can be directly applied",
+        "Consider expanding the search criteria for better similar questions"
+      ]
+    },
+    "solution_without_context": {
+      "approach": "This problem is a classic example of relative velocity where the motion of the boat can be decomposed into two independent components: one perpendicular to the river banks (responsible for crossing the river) and one parallel to the river banks (responsible for drifting downstream). The time taken to cross the river depends solely on the component of the boat's velocity that is directed perpendicular to the banks and the width of the river. The river's flow speed influences how far downstream the boat lands, but not the time it takes to traverse the width of the river.",
+      "steps": [
+        {
+          "step_number": 1,
+          "description": "Identify the given quantities and the objective.",
+          "work": "River width (W) = 0.5 km\\nRiver speed (v_r) = 30 km/hr (West to East)\\nBoat speed relative to water (v_b) = 40 km/hr (normal to bank)\\nObjective: Find the time (t) to cross the river.",
+          "explanation": "It's crucial to list all given information to ensure nothing is missed and to clearly state what needs to be calculated. The direction of velocities is important for relative velocity problems."
+        },
+        {
+          "step_number": 2,
+          "description": "Determine the velocity component responsible for crossing the river.",
+          "work": "The boatman starts sailing the boat at a speed of 40 km/hr *normal to the bank*. This means the boat's velocity component directly across the river, perpendicular to the flow, is 40 km/hr.\\nLet v_perp be the velocity component perpendicular to the banks.\\nv_perp = 40 km/hr.",
+          "explanation": "The key insight in river-crossing problems is that the motion perpendicular to the river's flow is independent of the motion parallel to the river's flow. The river's current only affects the boat's downstream drift, not how quickly it covers the perpendicular distance (the river's width). Therefore, the effective speed for crossing the river is the boat's speed directed perpendicular to the banks, relative to the water."
+        },
+        {
+          "step_number": 3,
+          "description": "Apply the formula for time using the relevant distance and speed.",
+          "work": "The general formula for time is: Time = Distance / Speed.\\nIn this context:\\nDistance to be covered = River width (W) = 0.5 km\\nSpeed for covering this distance = Velocity perpendicular to banks (v_perp) = 40 km/hr.\\nSo, t = W / v_perp.",
+          "explanation": "We use the fundamental relationship between distance, speed, and time. It's critical to use the distance that needs to be covered (the width) and the component of velocity that is effectively covering that distance (the perpendicular component)."
+        },
+        {
+          "step_number": 4,
+          "description": "Substitute the values and calculate the time.",
+          "work": "t = 0.5 km / 40 km/hr\\nt = 0.0125 hours\\n\\nTo convert this to more intuitive units (minutes or seconds):\\nt = 0.0125 hours * (60 minutes / 1 hour) = 0.75 minutes\\nt = 0.75 minutes * (60 seconds / 1 minute) = 45 seconds",
+          "explanation": "Performing the calculation yields the time in hours, as the units of distance (km) cancel out, leaving hours in the denominator's denominator, which moves it to the numerator. Converting to minutes or seconds often makes the result easier to grasp."
+        }
+      ],
+      "final_answer": "The boat shall cross the river in 0.0125 hours (or 0.75 minutes, or 45 seconds).",
+      "key_concepts": [
+        "Relative Velocity",
+        "Independence of Perpendicular Motions",
+        "Displacement, Velocity, and Time relationship (d = vt)"
+      ],
+      "common_mistakes": [
+        "Incorrectly using the resultant velocity: A common mistake is to try and calculate the resultant velocity of the boat relative to the ground (vector sum of boat's speed and river's speed) and use that to divide the width. The resultant velocity determines the overall path and speed relative to the ground, but only the component perpendicular to the bank determines the time to cross.",
+        "Adding/subtracting velocities incorrectly: Do not simply add or subtract the river speed and boat speed if they are not collinear or if the component for crossing is required.",
+        "Forgetting the independence of motion: Failing to recognize that the river's flow (parallel motion) does not affect the time it takes to cover the width (perpendicular motion)."
+      ],
+      "confidence_level": 10,
+      "solution_quality_indicators": {
+        "completeness": 10,
+        "clarity": 10,
+        "mathematical_rigor": 10
+      },
+      "solution_type": "without_context",
+      "context_used": null
+    },
+    "solution_with_context": {
+      "approach": "The time taken to cross a river is solely determined by the component of the boat's velocity perpendicular to the river banks and the width of the river. The river's speed causes a drift downstream but does not affect the time required to cover the perpendicular distance across the river. Therefore, we will directly use the river's width and the boat's speed normal to the bank to calculate the crossing time.",
+      "context_insights": "Similar Problem 2 strongly influenced this approach. It calculates the velocity perpendicular to the river flow (\\(V_b\\)) using the width (y) and time (t) (\\(V_b = y/t\\)). This highlights that the time to cross is simply the width divided by the velocity component directly across the river. It also demonstrates that the river's velocity is a separate, orthogonal component that does not interfere with the time taken to cover the perpendicular distance, when the boat's velocity relative to the water is directed perpendicular to the flow. Similar Problem 1, while dealing with a 'shortest path' scenario, also reinforces the concept of resolving velocities into independent components, which helps in understanding why the perpendicular component alone is relevant for crossing time.",
+      "steps": [
+        {
+          "step_number": 1,
+          "description": "Identify the given quantities relevant to the boat's motion perpendicular to the river flow.",
+          "work": "River width (D) = 0.5 km\\nBoat speed normal to bank (\\(V_{boat,y}\\)) = 40 km/hr",
+          "explanation": "The river width is the distance the boat needs to cover perpendicular to the banks. The boat's speed normal to the bank is the velocity component that directly contributes to covering this width.",
+          "similar_question_reference": "Similar Problem 2, where 'y' is the width of the river and \\(V_b\\) is the velocity component across the river."
+        },
+        {
+          "step_number": 2,
+          "description": "Recognize that the time taken to cross the river depends only on the distance perpendicular to the flow and the velocity component in that direction.",
+          "work": "The motion of the boat can be decoupled into two independent components: one perpendicular to the river flow (across the river) and one parallel to the river flow (downstream). The time to cross is determined solely by the perpendicular components.",
+          "explanation": "The river's velocity affects how far downstream the boat lands, but it does not add to or subtract from the speed at which the boat covers the width of the river, as the boat's relative velocity to water is already directed perpendicular to the flow. This is a fundamental concept in relative velocity problems.",
+          "similar_question_reference": "Both Similar Problem 1 and 2 implicitly or explicitly use this principle by separating perpendicular and parallel velocity components."
+        },
+        {
+          "step_number": 3,
+          "description": "Calculate the time taken to cross the river using the width and the boat's speed normal to the bank.",
+          "work": "Time (t) = Distance (D) / Velocity (\\(V_{boat,y}\\))\\nt = 0.5 km / 40 km/hr\\nt = 0.0125 hours",
+          "explanation": "This is a direct application of the basic distance = speed × time formula for the motion perpendicular to the river bank.",
+          "similar_question_reference": "Similar Problem 2 uses \\(V_b = y/t\\) which is rearranged to \\(t = y/V_b\\), directly applying this principle."
+        },
+        {
+          "step_number": 4,
+          "description": "Convert the time to a more commonly understood unit, such as minutes (optional but good practice).",
+          "work": "t = 0.0125 hours * (60 minutes / 1 hour)\\nt = 0.75 minutes",
+          "explanation": "Converting to minutes provides a more intuitive understanding of the time duration.",
+          "similar_question_reference": "Similar Problem 2 gives time in minutes, suggesting it's a practical unit for such problems."
+        }
+      ],
+      "final_answer": "The boat shall cross the river in 0.0125 hours or 0.75 minutes.",
+      "key_concepts": [
+        "Relative Velocity",
+        "Independence of Motion",
+        "Vector Decomposition"
+      ],
+      "common_mistakes": [
+        "Trying to incorporate the river's speed into the calculation for crossing time, which is incorrect as the river's speed only causes drift.",
+        "Incorrectly calculating the resultant velocity of the boat, especially if the question asked for drift or landing point.",
+        "Confusing the boat's speed relative to water with its speed relative to the ground."
+      ],
+      "confidence_level": 10,
+      "solution_quality_indicators": {
+        "completeness": 10,
+        "clarity": 10,
+        "mathematical_rigor": 10
+      },
+      "context_utilization": {
+        "questions_referenced": 2,
+        "approach_adaptation": "The approach directly adapted the core principle from Similar Problem 2 that the time to cross is independent of the river's flow when the boat is aimed perpendicular to the bank. Similar Problem 1 reinforced the vector decomposition concept.",
+        "context_helpfulness": 10
+      },
+      "solution_type": "with_context",
+      "context_used": [
+        {
+          "similar_question_text": "A boat crosses a river from port A to port B, which are just on the opposite side. The speed of the water is $V_W$ and that of boat is $V_B$ relative to still water. Assume $V_B = 2V_W$. What is the time taken by the boat, if it has to cross the river directly on the AB line ?",
+          "similarity_score": 0.9747,
+          "summarized_solution_approach": "The boat needs to travel from point A to point B directly across the river. The speed of the boat is \\(V_B\\), and the speed of the water is \\(V_W\\). Given that \\(V_B = 2V_W\\), the boat must travel at an angle \\(\\theta\\) such that \\(V_B \\sin(\\theta) = V_W\\). From this relationship, we find \\(\\theta = 30^\\circ\\). The time \\(t\\) taken to cross the river is the distance \\(D\\) divided by the component of the boat's velocity in the direction from A to B, which is \\(V_B \\cos(\\theta)\\). Substituting \\(\\theta = 30^\\circ\\), we get \\(t = \\frac{D}{V_B \\cos(30^\\circ)} = \\frac{2D}{V_B \\sqrt{3}}\\) "
+        },
+        {
+          "similar_question_text": "A boat which has a speed of 5 km/h in still water crosses a river of width 1 km along the shortest possible path in 15 min. The speed of the river water in km/h is:",
+          "similarity_score": 0.9748,
+          "summarized_solution_approach": "The problem is solved using the concept of relative velocity. First, the velocity of boat is calculated using the formula \\( V_b = \\frac{y}{t} \\), where y is the width of the river and t is the time taken to cross the river. Then river velocity \\( V_r \\) is calculated using \\( V_r = \\sqrt{(V_{br})^2 - (V_b)^2} \\), where \\( V_{br} \\) is the velocity of the boat with respect to the river."
+        }
+      ]
+    },
+    "comparative_analysis": {
+      "question_id": "015c4",
+      "subject": "Physics",
+      "timestamp": "2025-08-22T13:21:52.439903",
+      "solution_comparison": {
+        "completeness": {
+          "without_context": 10,
+          "with_context": 10,
+          "improvement": 0,
+          "improvement_percentage": 0.0
+        },
+        "clarity": {
+          "without_context": 10,
+          "with_context": 10,
+          "improvement": 0,
+          "improvement_percentage": 0.0
+        },
+        "mathematical_rigor": {
+          "without_context": 10,
+          "with_context": 10,
+          "improvement": 0,
+          "improvement_percentage": 0.0
+        },
+        "confidence_level": {
+          "without_context": 10,
+          "with_context": 10,
+          "improvement": 0,
+          "improvement_percentage": 0.0
+        }
+      },
+      "improvement_metrics": {
+        "solution_length_change": {
+          "without_steps": 4,
+          "with_steps": 4,
+          "step_count_change": 0
+        },
+        "concept_coverage": {
+          "without_concepts": 3,
+          "with_concepts": 3,
+          "additional_concepts": 0
+        },
+        "approach_sophistication": {
+          "context_utilization_score": 10,
+          "questions_referenced": 2,
+          "approach_adaptation_quality": 8.0
+        },
+        "relevance_correlation": {
+          "avg_similar_question_relevance": 4.72,
+          "solution_improvement_correlation": 0.0
+        }
+      },
+      "context_impact": {
+        "positive_impacts": [
+          "High context helpfulness"
+        ],
+        "negative_impacts": [],
+        "context_effectiveness": 7.888,
+        "similar_question_usage": {
+          "total_available": 2,
+          "actually_used": 2,
+          "usage_efficiency": 1.0
+        }
+      },
+      "recommendations": [
+        "Similar questions had minimal impact - consider refining selection strategy"
+      ]
+    },
+    "processing_status": "completed"
+  },
+  {
+    "question_id": "01a13",
+    "subject": "Chemistry",
+    "timestamp": "2025-08-22T13:21:52.440732",
+    "relevance_evaluation": {
+      "question_id": null,
+      "subject": "Chemistry",
+      "overall_score": 2.55,
+      "dimension_scores": {
+        "conceptual_similarity": 3.5,
+        "structural_similarity": 2.5,
+        "difficulty_alignment": 2.0,
+        "solution_transferability": 1.5
+      },
+      "individual_evaluations": [
+        {
+          "conceptual_similarity": {
+            "score": 3,
+            "reasoning": "Both questions deal with stoichiometry involving iron and oxygen, and the concept of mole ratios. However, the core conceptual challenge is very different. The Main Question requires understanding how to distribute initial reactant atoms (Fe and O) into a *mixture* of *two specific products* (FeO and Fe₂O₃), which typically involves setting up and solving a system of simultaneous equations based on the conservation of each element. The Similar Question, on the other hand, focuses on determining the *empirical formula* of a *single compound* from given reactant moles, which is a direct calculation of the simplest whole-number ratio of elements in a compound. While both are under the umbrella of stoichiometry, the specific concepts being tested (multi-product mass balance vs. empirical formula determination) are distinct."
+          },
+          "structural_similarity": {
+            "score": 2,
+            "reasoning": "The input structure is superficially similar: both provide initial moles of iron and oxygen. However, the output requested and the overall problem structure diverge significantly. The Main Question specifies a *mixture* of *two known products* and asks for their *mole ratio*. This necessitates a complex problem-solving structure involving algebraic equations. The Similar Question asks to identify *the single compound formed*, implying a direct calculation of a single empirical formula. The presence of a 'mixture' versus a 'single compound' fundamentally changes the problem structure and complexity."
+          },
+          "difficulty_alignment": {
+            "score": 1,
+            "reasoning": "There is a substantial mismatch in difficulty. The Main Question is a challenging stoichiometry problem that requires setting up and solving a system of two linear equations based on the conservation of Fe and O atoms. This demands strong algebraic skills in addition to stoichiometric understanding. The Similar Question is a relatively straightforward empirical formula problem, requiring only the calculation of a simple mole ratio (1.95/1.46) and recognition of common integer ratios. The cognitive load and required problem-solving steps for the main question are significantly higher."
+          },
+          "solution_transferability": {
+            "score": 1,
+            "reasoning": "The solution method for the Similar Question ('analyze mole ratio...find a simple whole number ratio...determine the formula') is largely not transferable to the Main Question. The Main Question requires setting up and solving algebraic equations (e.g., Fe balance: x + 2y = 1.0; O balance: x + 3y = 0.65 * 2). While both involve 'mole ratios' in a general sense, the specific application of that concept is entirely different. The 'scaling to a simple whole number ratio' approach used in the similar question's solution is irrelevant for a problem involving a mixture of products. There is no direct application of one solution method to the other."
+          },
+          "overall_assessment": "This similar question is *not* helpful for practicing or assessing understanding of the Main Question. Despite both involving iron, oxygen, and stoichiometry, they represent fundamentally different problem types in chemistry. The Main Question is a complex mass balance problem involving multiple products and simultaneous equations, while the Similar Question is a basic empirical formula determination. The high original similarity score of 0.9598 is highly inaccurate and misleading, as the questions test different skills and concepts at vastly different difficulty levels.",
+          "improvement_suggestions": "To find better similar questions for the Main Question, focus on problems that explicitly involve: \\n1. **Stoichiometry with multiple products:** Questions where initial reactants produce a *mixture* of two or more specified products. \\n2. **Mass/atom balance leading to simultaneous equations:** Problems that necessitate setting up and solving a system of linear equations based on the conservation of individual elements in the reactants and products. \\n\\n**Examples of more suitable similar questions:**\\n*   'A 5.0 g mixture of NaCl and KCl reacts with excess AgNO₃ solution to produce 11.0 g of AgCl precipitate. What is the mass percentage of NaCl in the original mixture?' (This uses mass but the underlying concept of solving for two components in a mixture is identical).\\n*   '1.0 mol of a hydrocarbon, CₓHy, reacts completely with 4.0 mol of O₂ to produce a mixture of 2.0 mol CO₂ and 3.0 mol H₂O. Determine the empirical formula of the hydrocarbon.' (This is the reverse problem but uses the same mass balance/simultaneous equation principle).\\n*   'A mixture of only FeO and Fe₂O₃ contains a total of 1.0 mol of Fe atoms and 1.2 mol of O atoms. What is the mole ratio of FeO to Fe₂O₃ in the mixture?' (This is very close, just presenting the total atoms differently).",
+          "similar_question_index": 0,
+          "original_similarity_score": 0.9598
+        },
+        {
+          "conceptual_similarity": {
+            "score": 4,
+            "reasoning": "Both questions deal with stoichiometry, balancing chemical equations, and the reaction of iron with oxygen to form iron oxides. The concept of limiting reactants is also present in both, although applied differently. However, a major conceptual difference is that the Main Question involves the simultaneous formation of *two* different products (FeO and Fe₂O₃) from the same reactants, which necessitates a more advanced approach, typically involving a system of equations. The Similar Question, in contrast, is a straightforward limiting reactant problem for the formation of a *single* product (Fe₂O₃). The core challenge of handling a multi-product scenario is missing from the similar question."
+          },
+          "structural_similarity": {
+            "score": 3,
+            "reasoning": "The structural analogy is weak. The Main Question provides initial moles of two reactants and asks for a *mole ratio of two products* that are formed. This implies two concurrent reaction pathways must be considered. The Similar Question provides initial moles of two reactants and asks for the *absolute number of moles of a single specific product*. The presence of a mixture of products in the Main Question fundamentally alters its structure and complexity compared to the single-product scenario of the Similar Question."
+          },
+          "difficulty_alignment": {
+            "score": 3,
+            "reasoning": "The Main Question is significantly more difficult. It requires setting up and solving a system of two linear equations based on the conservation of total iron and total oxygen atoms, considering the two different product formation reactions. This is an advanced stoichiometry problem. The Similar Question, as described by its solution approach, is a standard, fundamental limiting reactant problem for a single reaction, which is typically introduced much earlier and is less challenging than the multi-product scenario. The Similar Question is a prerequisite skill, but not at the same difficulty level."
+          },
+          "solution_transferability": {
+            "score": 2,
+            "reasoning": "The solution method for the Similar Question (identify limiting reagent for a single reaction and calculate product) is a very small part of the necessary approach for the Main Question. The Main Question's solution primarily involves setting up and solving a system of simultaneous equations (e.g., let x moles of FeO and y moles of Fe₂O₃ be formed, then relate total Fe and total O₂ consumed to x and y using their respective stoichiometries). This critical algebraic step is completely absent from the Similar Question's solution approach. While balancing equations and basic mole ratios are common, the core problem-solving strategy for the Main Question is not transferable from the Similar Question."
+          },
+          "overall_assessment": "This similar question is not very helpful because it drastically oversimplifies the main question's core challenge. The main question requires understanding how to approach problems where a reactant can form multiple products, necessitating the use of simultaneous equations to determine the relative amounts of those products. The similar question is a basic limiting reactant problem for a single product, which does not prepare the student for the higher-level problem-solving strategy required for the main question. The conceptual, structural, and difficulty gaps are substantial.",
+          "improvement_suggestions": "To find better similar questions, one should look for problems that involve: 1) The formation of *multiple products* from the same set of reactants. 2) Requiring the setup and solution of *simultaneous equations* (or an equivalent algebraic method) to determine the amounts or ratios of the products. 3) Problems asking for ratios of products or amounts of components in a product mixture. For instance, a problem involving a mixture of a hydrocarbon burning to produce CO and CO₂, and asking for the ratio of CO to CO₂ based on oxygen consumed or total carbon in products would be more conceptually aligned. Or, a problem where a given mass of metal reacts with oxygen to form a mixture of two different oxides, and based on the total mass of the product mixture, the individual masses of the oxides are determined.",
+          "similar_question_index": 1,
+          "original_similarity_score": 0.9548
+        }
+      ],
+      "recommendations": [
+        "Find questions that test the same core concepts/principles",
+        "Look for questions with similar problem structure and format",
+        "Ensure similar questions match the difficulty level",
+        "Select questions whose solution methods can be directly applied",
+        "Consider expanding the search criteria for better similar questions"
+      ]
+    },
+    "solution_without_context": {
+      "approach": "This problem involves the reaction of two reactants (Fe and O₂) to form a mixture of two products (FeO and Fe₂O₃). Since we are given the initial moles of reactants and asked for the mole ratio of products, we can use a system of linear equations based on the conservation of atoms (mole balance) for each element involved (Iron and Oxygen). We will set up two equations with two unknowns (moles of FeO and Fe₂O₃ formed) and then solve for these unknowns.",
+      "steps": [
+        {
+          "step_number": 1,
+          "description": "Define variables for the moles of each product formed.",
+          "work": "Let x = moles of FeO formed.\\nLet y = moles of Fe₂O₃ formed.",
+          "explanation": "Assigning variables helps us set up the mathematical equations systematically. We have two unknown quantities (moles of FeO and Fe₂O₃), so we'll need two independent equations to solve for them."
+        },
+        {
+          "step_number": 2,
+          "description": "Formulate an equation based on the conservation of iron (Fe) atoms.",
+          "work": "Each mole of FeO contains 1 mole of Fe.\\nEach mole of Fe₂O₃ contains 2 moles of Fe.\\nInitial moles of Fe = 1.0 mol.\\n\\nEquation 1 (Fe balance): (1 * x) + (2 * y) = 1.0 mol",
+          "explanation": "The total number of iron atoms in the products must equal the initial number of iron atoms in the reactants. By multiplying the moles of each product by the number of iron atoms it contains, and summing them, we get an expression equal to the initial moles of Fe."
+        },
+        {
+          "step_number": 3,
+          "description": "Formulate an equation based on the conservation of oxygen (O) atoms.",
+          "work": "Each mole of FeO contains 1 mole of O.\\nEach mole of Fe₂O₃ contains 3 moles of O.\\nInitial moles of O₂ = 0.65 mol, which means initial moles of O atoms = 0.65 mol O₂ * (2 mol O / 1 mol O₂) = 1.30 mol O.\\n\\nEquation 2 (O balance): (1 * x) + (3 * y) = 1.30 mol",
+          "explanation": "Similarly, the total number of oxygen atoms in the products must equal the initial number of oxygen atoms supplied by O₂. It's crucial to remember that O₂ is diatomic, so 0.65 mol of O₂ provides 2 * 0.65 = 1.30 mol of oxygen atoms."
+        },
+        {
+          "step_number": 4,
+          "description": "Solve the system of two linear equations for x and y.",
+          "work": "Our system of equations is:\\n1) x + 2y = 1.0\\n2) x + 3y = 1.3\\n\\nSubtract Equation 1 from Equation 2:\\n(x + 3y) - (x + 2y) = 1.3 - 1.0\\ny = 0.3 mol (This is the moles of Fe₂O₃)\\n\\nSubstitute the value of y back into Equation 1:\\nx + 2(0.3) = 1.0\\nx + 0.6 = 1.0\\nx = 1.0 - 0.6\\nx = 0.4 mol (This is the moles of FeO)",
+          "explanation": "We use the method of elimination (or substitution) to solve for the two unknown variables. By subtracting the first equation from the second, 'x' is eliminated, allowing us to directly solve for 'y'. Once 'y' is known, it can be substituted back into either original equation to find 'x'."
+        },
+        {
+          "step_number": 5,
+          "description": "Calculate the mole ratio of ferrous oxide (FeO) to ferric oxide (Fe₂O₃).",
+          "work": "Moles of FeO (x) = 0.4 mol\\nMoles of Fe₂O₃ (y) = 0.3 mol\\n\\nMole ratio (FeO : Fe₂O₃) = x / y = 0.4 mol / 0.3 mol = 4/3",
+          "explanation": "The problem asks for the mole ratio of ferrous oxide to ferric oxide. This is simply the moles of FeO divided by the moles of Fe₂O₃. The ratio is simplified to its smallest whole number form."
+        }
+      ],
+      "final_answer": "The mole ratio of ferrous oxide (FeO) to ferric oxide (Fe₂O₃) is 4:3.",
+      "key_concepts": [
+        "Stoichiometry",
+        "Mole Concept",
+        "Conservation of Mass (Atom Balance)",
+        "System of Linear Equations",
+        "Chemical Formulas"
+      ],
+      "common_mistakes": [
+        "**Incorrectly counting atoms in formulas:** Forgetting that Fe₂O₃ has 2 Fe atoms and 3 O atoms, or that O₂ has 2 O atoms.",
+        "**Confusing moles of molecules with moles of atoms:** Forgetting to multiply moles of O₂ by 2 when calculating moles of O atoms.",
+        "**Errors in setting up equations:** Misinterpreting how each product contributes atoms to the total balance.",
+        "**Algebraic errors:** Mistakes when solving the system of linear equations.",
+        "**Assuming a single reaction:** This problem explicitly states a 'mixture' of products, so assuming only one product is formed would lead to an incorrect solution."
+      ],
+      "confidence_level": 10,
+      "solution_quality_indicators": {
+        "completeness": 10,
+        "clarity": 10,
+        "mathematical_rigor": 10
+      },
+      "solution_type": "without_context",
+      "context_used": null
+    },
+    "solution_with_context": {
+      "approach": "The problem involves the complete reaction of given moles of two reactants (Fe and O₂) to form a mixture of two specific products (FeO and Fe₂O₃). To determine the mole ratio of the products, we will employ a 'conservation of atoms' or 'conservation of moles' approach. This strategy involves setting up a system of linear equations. First, we write the balanced chemical equations for the formation of each product. Then, we define variables for the unknown moles of each product formed. Using these variables, we construct two separate equations: one representing the total moles of iron consumed across both reactions, and another representing the total moles of oxygen (or O₂) consumed. Solving this system of two linear equations will yield the individual moles of each product, from which their mole ratio can be calculated.",
+      "context_insights": "Both similar problems emphasize the fundamental principles of stoichiometry and balanced chemical equations. \\n\\n*   **Similar Problem 1** (determining compound formula from reactant moles) highlights the importance of analyzing mole ratios and how reactant moles relate to product composition. Although it addresses a single product, it reinforces the need to precisely track elemental moles in compounds, which is crucial for setting up our conservation equations for Fe and O.\\n*   **Similar Problem 2** (limiting reagent and amount of a single product) underscores the necessity of writing balanced chemical equations and using stoichiometry to calculate product quantities. The phrase 'reacts completely' in our main problem resonates with the concept of a limiting reagent in Similar Problem 2, implying that all given amounts of Fe and O₂ are accounted for in the final product mixture. We adapt this by considering the total consumption of both reactants distributed between two simultaneous reactions, rather than one limiting reagent for a single reaction. \\n\\nThe combined insight from both problems guides us to use balanced equations and conserve the total moles of each element from the reactants into the respective products, leading to a system of equations.",
+      "steps": [
+        {
+          "step_number": 1,
+          "description": "Write the balanced chemical equations for the formation of each product (FeO and Fe₂O₃) from Fe and O₂.",
+          "work": "For FeO: Fe + ½ O₂ → FeO\\nFor Fe₂O₃: 2 Fe + 1.5 O₂ → Fe₂O₃ (or 4 Fe + 3 O₂ → 2 Fe₂O₃ if avoiding fractions, but fractions are fine for calculations)",
+          "explanation": "This is a foundational step in any stoichiometry problem, allowing us to establish the correct mole ratios between reactants and products. This directly aligns with the approach in Similar Problem 2, which emphasizes starting with a balanced chemical equation.",
+          "similar_question_reference": "SIMILAR PROBLEM 2"
+        },
+        {
+          "step_number": 2,
+          "description": "Define variables for the unknown moles of each product formed.",
+          "work": "Let 'x' be the moles of FeO formed.\\nLet 'y' be the moles of Fe₂O₃ formed.",
+          "explanation": "Introducing variables simplifies the subsequent setup of conservation equations. This is a common mathematical strategy for problems with multiple unknown quantities.",
+          "similar_question_reference": null
+        },
+        {
+          "step_number": 3,
+          "description": "Set up an equation based on the conservation of total moles of Iron (Fe).",
+          "work": "From the balanced equations and defined variables:\\n- To form 'x' moles of FeO, 'x' moles of Fe are required.\\n- To form 'y' moles of Fe₂O₃, '2y' moles of Fe are required.\\nTotal Fe provided = 1.0 mol.\\nEquation 1: x + 2y = 1.0",
+          "explanation": "Since Fe reacts completely, the total moles of Fe initially present must equal the sum of Fe moles incorporated into FeO and Fe₂O₃. This uses the stoichiometric ratios from the balanced equations (similar to the general approach of both problems) and applies the principle of conservation of mass/atoms.",
+          "similar_question_reference": "SIMILAR PROBLEM 1, SIMILAR PROBLEM 2"
+        },
+        {
+          "step_number": 4,
+          "description": "Set up an equation based on the conservation of total moles of Oxygen (O₂).",
+          "work": "From the balanced equations and defined variables:\\n- To form 'x' moles of FeO, 'x * (½)' = 0.5x moles of O₂ are required.\\n- To form 'y' moles of Fe₂O₃, 'y * (1.5)' = 1.5y moles of O₂ are required.\\nTotal O₂ provided = 0.65 mol.\\nEquation 2: 0.5x + 1.5y = 0.65",
+          "explanation": "Similarly, the total moles of O₂ initially present must equal the sum of O₂ moles consumed to form FeO and Fe₂O₃. This again applies stoichiometric ratios from the balanced equations and the principle of conservation.",
+          "similar_question_reference": "SIMILAR PROBLEM 1, SIMILAR PROBLEM 2"
+        },
+        {
+          "step_number": 5,
+          "description": "Solve the system of two linear equations for 'x' (moles of FeO) and 'y' (moles of Fe₂O₃).",
+          "work": "From Equation 1: x = 1.0 - 2y\\nSubstitute this expression for 'x' into Equation 2:\\n0.5(1.0 - 2y) + 1.5y = 0.65\\n0.5 - y + 1.5y = 0.65\\n0.5 + 0.5y = 0.65\\n0.5y = 0.65 - 0.5\\n0.5y = 0.15\\ny = 0.15 / 0.5\\ny = 0.3 mol Fe₂O₃\\n\\nNow substitute the value of 'y' back into the expression for 'x':\\nx = 1.0 - 2(0.3)\\nx = 1.0 - 0.6\\nx = 0.4 mol FeO",
+          "explanation": "Solving the system of equations allows us to determine the exact molar quantities of each product formed, which are the intermediate values needed to find the final ratio.",
+          "similar_question_reference": null
+        },
+        {
+          "step_number": 6,
+          "description": "Calculate the mole ratio of ferrous oxide (FeO) to ferric oxide (Fe₂O₃).",
+          "work": "Mole Ratio = Moles of FeO / Moles of Fe₂O₃\\nRatio = x / y = 0.4 mol / 0.3 mol = 4/3",
+          "explanation": "The final step is to express the calculated moles of each product as a ratio, as requested by the problem. This directly relates to the concept of mole ratios highlighted in Similar Problem 1.",
+          "similar_question_reference": "SIMILAR PROBLEM 1"
+        }
+      ],
+      "final_answer": "4/3",
+      "key_concepts": [
+        "Stoichiometry",
+        "Conservation of Mass/Atoms",
+        "System of Linear Equations",
+        "Balanced Chemical Equations",
+        "Mole Ratios"
+      ],
+      "common_mistakes": [
+        "Incorrectly balancing the chemical equations, especially for oxygen (e.g., using O instead of O₂).",
+        "Algebraic errors when setting up or solving the system of equations.",
+        "Incorrectly identifying the stoichiometric coefficients for Fe or O₂ in the conservation equations.",
+        "Not recognizing that 'reacts completely' implies all initial moles of reactants are accounted for in the products.",
+        "Confusing the ratio of atoms within a molecule (e.g., Fe:O in FeO) with the mole ratio of the compounds themselves."
+      ],
+      "confidence_level": 9,
+      "solution_quality_indicators": {
+        "completeness": 10,
+        "clarity": 9,
+        "mathematical_rigor": 9
+      },
+      "context_utilization": {
+        "questions_referenced": 2,
+        "approach_adaptation": "The similar problems provided a strong foundation in the fundamental principles of stoichiometry, such as balanced equations, mole ratios, and the calculation of product amounts from reactant moles. We adapted these principles to a more complex scenario involving the formation of a *mixture* of products by extending the concept of conservation of moles to set up a system of linear equations for each reactant element (Fe and O₂). This allowed us to account for the distribution of reactants across both product formation pathways simultaneously.",
+        "context_helpfulness": 8
+      },
+      "solution_type": "with_context",
+      "context_used": [
+        {
+          "similar_question_text": "The compound formed when 1.95 moles of oxygen combine with 1.46 moles of iron is :",
+          "similarity_score": 0.9598,
+          "summarized_solution_approach": "To determine the compound formed by the combination of iron and oxygen, the mole ratio between iron and oxygen is analyzed. Given 1.46 moles of iron and 1.95 moles of oxygen, the ratio is examined to find a simple whole number ratio. By scaling the given ratio, it is found that 3 moles of iron combine with approximately 4 moles of oxygen. Therefore, the formula of the iron oxide compound is determined to be $Fe_3O_4$."
+        },
+        {
+          "similar_question_text": "The number of moles of $F{e_2}{O_3}$ formed when 0.5 moles of O${_2}$ and 0.5 moles of Fe are allowed to react are",
+          "similarity_score": 0.9548,
+          "summarized_solution_approach": "The problem is based on the concept of limiting reagent. First, the balanced chemical equation is written. Then, by using the given number of moles of reactants, the limiting reagent is identified. Here, $Fe$ is the limiting reagent. Finally, the amount of $F{e_2}{O_3}$ formed from the given amount of limiting reagent is calculated using stoichiometry."
+        }
+      ]
+    },
+    "comparative_analysis": {
+      "question_id": "01a13",
+      "subject": "Chemistry",
+      "timestamp": "2025-08-22T13:22:57.167562",
+      "solution_comparison": {
+        "completeness": {
+          "without_context": 10,
+          "with_context": 10,
+          "improvement": 0,
+          "improvement_percentage": 0.0
+        },
+        "clarity": {
+          "without_context": 10,
+          "with_context": 9,
+          "improvement": -1,
+          "improvement_percentage": -10.0
+        },
+        "mathematical_rigor": {
+          "without_context": 10,
+          "with_context": 9,
+          "improvement": -1,
+          "improvement_percentage": -10.0
+        },
+        "confidence_level": {
+          "without_context": 10,
+          "with_context": 9,
+          "improvement": -1,
+          "improvement_percentage": -10.0
+        }
+      },
+      "improvement_metrics": {
+        "solution_length_change": {
+          "without_steps": 5,
+          "with_steps": 6,
+          "step_count_change": 1
+        },
+        "concept_coverage": {
+          "without_concepts": 5,
+          "with_concepts": 5,
+          "additional_concepts": 0
+        },
+        "approach_sophistication": {
+          "context_utilization_score": 8,
+          "questions_referenced": 2,
+          "approach_adaptation_quality": 8.0
+        },
+        "relevance_correlation": {
+          "avg_similar_question_relevance": 2.55,
+          "solution_improvement_correlation": 0.006533333333333333
+        }
+      },
+      "context_impact": {
+        "positive_impacts": [
+          "High context helpfulness"
+        ],
+        "negative_impacts": [
+          "Poor relevance of similar questions"
+        ],
+        "context_effectiveness": 6.220000000000001,
+        "similar_question_usage": {
+          "total_available": 2,
+          "actually_used": 2,
+          "usage_efficiency": 1.0
+        }
+      },
+      "recommendations": [
+        "Similar questions had minimal impact - consider refining selection strategy"
+      ]
+    },
+    "processing_status": "completed"
+  }
+]

@@ -1,0 +1,201 @@
+{
+  "framework_summary": {
+    "total_questions_processed": 5,
+    "successful_evaluations": 5,
+    "success_rate": 100.0,
+    "processing_timestamp": "2025-08-22T12:18:03.909345"
+  },
+  "quantifiable_metrics": {
+    "total_questions_analyzed": 5,
+    "average_improvement_score": -0.07,
+    "questions_with_positive_impact_percentage": 0.0,
+    "average_context_effectiveness": 7.8696,
+    "average_relevance_score": 5.3740000000000006
+  },
+  "aggregate_analysis": {
+    "summary_statistics": {
+      "avg_improvement_score": -0.07,
+      "context_effectiveness_avg": 7.8696,
+      "questions_with_positive_impact": 0,
+      "questions_with_negative_impact": 4
+    },
+    "performance_patterns": {
+      "high_performing_characteristics": [
+        "High relevance scores correlate with better improvements"
+      ],
+      "low_performing_characteristics": [
+        "Low relevance scores lead to minimal or negative improvements"
+      ],
+      "optimal_similarity_threshold": 0.75
+    },
+    "subject_wise_analysis": {
+      "Mathematics": {
+        "question_count": 3,
+        "avg_improvement": -0.10000000000000002,
+        "avg_context_effectiveness": 8.206666666666667
+      },
+      "Physics": {
+        "question_count": 1,
+        "avg_improvement": -0.05,
+        "avg_context_effectiveness": 7.88
+      },
+      "Chemistry": {
+        "question_count": 1,
+        "avg_improvement": 0.0,
+        "avg_context_effectiveness": 6.848000000000001
+      }
+    },
+    "recommendations": [
+      "Similar questions have mixed impact - implement more selective filtering"
+    ],
+    "total_questions_analyzed": 5
+  },
+  "subject_breakdown": {
+    "Mathematics": {
+      "count": 3,
+      "avg_relevance_scores": [
+        10.0,
+        7.1,
+        1.95
+      ],
+      "improvement_indicators": [
+        {
+          "solution_length_change": {
+            "without_steps": 5,
+            "with_steps": 4,
+            "step_count_change": -1
+          },
+          "concept_coverage": {
+            "without_concepts": 6,
+            "with_concepts": 6,
+            "additional_concepts": 0
+          },
+          "approach_sophistication": {
+            "context_utilization_score": 10,
+            "questions_referenced": 2,
+            "approach_adaptation_quality": 6.0
+          },
+          "relevance_correlation": {
+            "avg_similar_question_relevance": 10.0,
+            "solution_improvement_correlation": 0.0
+          }
+        },
+        {
+          "solution_length_change": {
+            "without_steps": 6,
+            "with_steps": 5,
+            "step_count_change": -1
+          },
+          "concept_coverage": {
+            "without_concepts": 5,
+            "with_concepts": 4,
+            "additional_concepts": -1
+          },
+          "approach_sophistication": {
+            "context_utilization_score": 10,
+            "questions_referenced": 1,
+            "approach_adaptation_quality": 8.0
+          },
+          "relevance_correlation": {
+            "avg_similar_question_relevance": 7.1,
+            "solution_improvement_correlation": 0.0
+          }
+        },
+        {
+          "solution_length_change": {
+            "without_steps": 4,
+            "with_steps": 4,
+            "step_count_change": 0
+          },
+          "concept_coverage": {
+            "without_concepts": 5,
+            "with_concepts": 4,
+            "additional_concepts": -1
+          },
+          "approach_sophistication": {
+            "context_utilization_score": 10,
+            "questions_referenced": 2,
+            "approach_adaptation_quality": 8.0
+          },
+          "relevance_correlation": {
+            "avg_similar_question_relevance": 1.95,
+            "solution_improvement_correlation": 0.004066666666666666
+          }
+        }
+      ],
+      "avg_relevance_score": 6.3500000000000005
+    },
+    "Physics": {
+      "count": 1,
+      "avg_relevance_scores": [
+        4.7
+      ],
+      "improvement_indicators": [
+        {
+          "solution_length_change": {
+            "without_steps": 5,
+            "with_steps": 4,
+            "step_count_change": -1
+          },
+          "concept_coverage": {
+            "without_concepts": 3,
+            "with_concepts": 3,
+            "additional_concepts": 0
+          },
+          "approach_sophistication": {
+            "context_utilization_score": 10,
+            "questions_referenced": 2,
+            "approach_adaptation_quality": 6.0
+          },
+          "relevance_correlation": {
+            "avg_similar_question_relevance": 4.7,
+            "solution_improvement_correlation": 0.0
+          }
+        }
+      ],
+      "avg_relevance_score": 4.7
+    },
+    "Chemistry": {
+      "count": 1,
+      "avg_relevance_scores": [
+        3.12
+      ],
+      "improvement_indicators": [
+        {
+          "solution_length_change": {
+            "without_steps": 5,
+            "with_steps": 5,
+            "step_count_change": 0
+          },
+          "concept_coverage": {
+            "without_concepts": 5,
+            "with_concepts": 5,
+            "additional_concepts": 0
+          },
+          "approach_sophistication": {
+            "context_utilization_score": 9,
+            "questions_referenced": 2,
+            "approach_adaptation_quality": 6.0
+          },
+          "relevance_correlation": {
+            "avg_similar_question_relevance": 3.12,
+            "solution_improvement_correlation": 0.0025066666666666666
+          }
+        }
+      ],
+      "avg_relevance_score": 3.12
+    }
+  },
+  "key_insights": [
+    "Average relevance score across dataset: 5.37/10",
+    "Average context effectiveness: 7.87/10"
+  ],
+  "production_recommendations": [
+    "Implement real-time relevance evaluation before using similar questions",
+    "Set minimum relevance threshold of 7.0 for production use",
+    "Monitor solution quality improvements continuously",
+    "Implement A/B testing framework for context vs no-context solutions",
+    "Create feedback loop to improve similar question selection",
+    "Implement caching for frequently evaluated question patterns"
+  ]
+}
